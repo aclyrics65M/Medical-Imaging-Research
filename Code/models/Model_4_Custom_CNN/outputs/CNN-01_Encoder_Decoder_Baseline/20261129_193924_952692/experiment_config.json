@@ -1,0 +1,53 @@
+{
+    "experiment_name": "CNN-01_Encoder_Decoder_Baseline",
+    "run_id": "20261129_193924_952692",
+    "model_name": "Custom_CNN_Brain_Tumor_Segmentation",
+    "random_seed": 42,
+    "tensorflow_version": "2.13.1",
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "total_parameters": 1756993,
+    "trainable_parameters": 1754177,
+    "non_trainable_parameters": 2816,
+    "training_images": 7285,
+    "validation_images": 1710,
+    "testing_images": 1630,
+    "excluded_images": 895,
+    "batch_size": 8,
+    "maximum_epochs": 50,
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "minimum_learning_rate": 1e-06,
+    "loss_function": "BCE-Dice",
+    "bce_weight": 0.5,
+    "dice_weight": 0.5,
+    "segmentation_threshold": 0.5,
+    "encoder_filters": [
+        32,
+        64,
+        128
+    ],
+    "bottleneck_filters": 256,
+    "decoder_filters": [
+        128,
+        64,
+        32
+    ],
+    "dropout_rate": 0.3,
+    "skip_connections": false,
+    "augmentation_enabled": true,
+    "horizontal_flip": true,
+    "brightness_augmentation": true,
+    "brightness_delta": 0.05,
+    "use_clahe": false,
+    "early_stopping_patience": 8,
+    "lr_reduction_patience": 3,
+    "lr_reduction_factor": 0.5,
+    "monitor_metric": "val_positive_dice",
+    "split_manifest_sha256": "6715061a147046bc9c8048316aae103ad6539027720222ecb06ec3d171b67347",
+    "patient_level_independence_verified": false,
+    "test_set_evaluated": false
+}

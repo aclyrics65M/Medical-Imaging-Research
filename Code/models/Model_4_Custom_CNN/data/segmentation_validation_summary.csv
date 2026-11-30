@@ -1,0 +1,4 @@
+Category,Count,Percentage
+Original MRI images,11520,100.0
+Validated MRI-mask pairs,10625,92.23090277777777
+Excluded MRI images,895,7.769097222222222

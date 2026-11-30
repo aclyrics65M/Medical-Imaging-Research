@@ -1,0 +1,7 @@
+{
+    "training_batch_seconds": 3.0607596799964085,
+    "validation_batch_seconds": 1.6950391800142826,
+    "estimated_epoch_seconds": 3151.0904529997847,
+    "estimated_total_hours": 8.753029036110513,
+    "maximum_epochs": 10
+}
