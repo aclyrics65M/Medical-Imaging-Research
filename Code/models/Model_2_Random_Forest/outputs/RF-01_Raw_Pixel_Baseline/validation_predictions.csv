@@ -16,7 +16,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic T
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 004.jpg",1,1,0.7458660085427554,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 005.jpg",1,1,0.6467895316555351,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 006.jpg",1,1,0.6577293329381686,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 007.jpg",1,1,0.5753953294298095,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 007.jpg",1,1,0.5753953294298096,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 008.jpg",1,1,0.5943343555304669,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 009.jpg",1,1,0.648493016890865,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Embryonic Tumors/Embryonic Tumors T1C+/Medulloblastoma T1C+/T1C+ - Desmoplastic medulloblastoma ventricle , spinal 010.jpg",1,1,0.594558303644564,0
@@ -270,9 +270,9 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Ependymom
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 003.jpg",1,1,0.8187220421215835,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 004.jpg",1,1,0.7625974365436651,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 005.jpg",1,1,0.8456748900198514,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 006.jpg",1,1,0.7272949885972558,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 006.jpg",1,1,0.7272949885972557,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 007.jpg",1,1,0.805520617589381,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 008.jpg",1,1,0.6940742003790461,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 008.jpg",1,1,0.694074200379046,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 009.jpg",1,1,0.7417680419528843,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 010.jpg",1,1,0.8327341848501731,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1/Glioblastoma T1/T1 - Glioblastoma with hemorrhage intraparenchymal , parietal 011.jpg",1,1,0.6768884853570211,0
@@ -390,7 +390,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocy
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma cerebellopontine angle , ventricle 012.jpg",1,1,1.0,1
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma cerebellopontine angle , ventricle 013.jpg",1,1,0.985,1
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma cerebellopontine angle , ventricle 014.jpg",1,1,0.99,1
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma ventricle , supratentorial 021.jpg",1,1,0.8676619476308484,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma ventricle , supratentorial 021.jpg",1,1,0.8676619476308486,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma ventricle , supratentorial 022.jpg",1,1,0.8014062809413737,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma ventricle , supratentorial 023.jpg",1,1,0.7697379922473143,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Gliomas/Gliomas T1C+/Astrocytoma T1C+/T1C+ - Pilocytic astrocytoma ventricle , supratentorial 024.jpg",1,1,0.7697379922473143,0
@@ -866,12 +866,12 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Intraventricular meningioma ventricle , intraventricular 026.jpg",1,1,1.0,1
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Intraventricular meningioma ventricle , intraventricular 027.jpg",1,1,1.0,1
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Intraventricular meningioma ventricle , intraventricular 028.jpg",1,1,1.0,1
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 179.jpg,1,1,0.8028758215224441,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 179.jpg,1,1,0.802875821522444,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 180.jpg,1,1,0.8028314766131774,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 181.jpg,1,1,0.7887656346906663,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 182.jpg,1,1,0.8281942239796151,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 183.jpg,1,1,0.8098175384255825,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 184.jpg,1,1,0.8133671950420412,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 184.jpg,1,1,0.8133671950420414,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 185.jpg,1,1,0.8581875819918333,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 186.jpg,1,1,0.8434838076453234,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1/Meningioma T1/T1 - Meningioma frontal 187.jpg,1,1,0.995,1
@@ -1033,7 +1033,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 178.jpg",1,1,0.9457508537813633,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 179.jpg",1,1,0.6641044635490863,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 180.jpg",1,1,0.639422173813311,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 181.jpg",1,1,0.5414761626456677,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 181.jpg",1,1,0.5414761626456676,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 182.jpg",1,1,0.5266689910572958,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 183.jpg",1,0,0.36465753061391143,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 184.jpg",1,1,0.9569094799790596,1
@@ -1051,7 +1051,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 196.jpg",1,1,0.6039212392683837,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 197.jpg",1,0,0.47306917620249656,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 198.jpg",1,0,0.49050620051896876,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 199.jpg",1,0,0.49530689173742104,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 199.jpg",1,0,0.4953068917374211,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 200.jpg",1,0,0.45079463592057395,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 201.jpg",1,0,0.4646490867060309,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T1C+/Meningioma T1C+/T1C+ - Meningioma ventricle , brainstem 202.jpg",1,1,0.9755020530048526,1
@@ -1137,7 +1137,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 041.jpg,1,1,0.742280471855165,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 042.jpg,1,1,0.734501336370917,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 043.jpg,1,1,0.7071258876861467,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 044.jpg,1,1,0.7217964976719681,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 044.jpg,1,1,0.721796497671968,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 045.jpg,1,1,0.7446830439151161,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 046.jpg,1,1,1.0,1
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Intraventricular meningioma ventricle 047.jpg,1,1,1.0,1
@@ -1197,7 +1197,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma frontal 106.jpg,1,1,0.8654124553161384,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 012.jpg",1,1,0.7729791968685826,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 013.jpg",1,1,0.7695145765334571,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 014.jpg",1,1,0.7750336550540373,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 014.jpg",1,1,0.7750336550540375,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 015.jpg",1,1,0.790715416423091,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Meningioma interhemispheric , ventricle 016.jpg",1,1,0.7511323139929976,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Olfactory groove meningioma frontal , planum sphenoidale 001.jpg",1,1,0.7430138503982202,0
@@ -1221,7 +1221,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Mening
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Pineal region meningioma pineal 010.jpg,1,1,1.0,1
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 029.jpg,1,1,0.6119178415009806,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 030.jpg,1,1,0.6222948116267303,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 031.jpg,1,1,0.7058296599226845,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 031.jpg,1,1,0.7058296599226844,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 032.jpg,1,1,0.659757085585833,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 033.jpg,1,1,0.659757085585833,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Meningothelial Tumors/Meningothelial Tumors T2/Meningioma T2/T2 - Rhabdoid meningioma 034.jpg,1,1,0.6986296265895687,0
@@ -1298,7 +1298,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sh
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 011.jpg,1,1,0.8144822890494562,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 012.jpg,1,1,0.8914906059474929,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 013.jpg,1,1,0.839289662122028,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 014.jpg,1,1,0.8796216790071151,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 014.jpg,1,1,0.8796216790071152,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 015.jpg,1,1,0.9154914769192485,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 016.jpg,1,1,0.9040217434681052,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Nerve Sheath Tumors/Nerve Sheath Tumors T1/Schwannoma T1/T1 - Vestibular schwannoma brainstem 017.jpg,1,1,0.893632171471002,0
@@ -1423,7 +1423,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 072.jpg,0,1,0.801859109055961,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 073.jpg,0,1,0.7826734497230831,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 074.jpg,0,1,0.8275469618162503,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 075.jpg,0,1,0.8316223820158665,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 075.jpg,0,1,0.8316223820158666,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 076.jpg,0,1,0.8417433955105355,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 077.jpg,0,1,0.8762516844614906,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T1 - Normal brain MRI with post-contrast FLAIR 078.jpg,0,1,0.8909443822321761,0
@@ -1519,7 +1519,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 184.jpg",0,1,0.6440456850483339,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 185.jpg",0,1,0.6440556390112553,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 186.jpg",0,1,0.6216437158758175,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 187.jpg",0,1,0.5879249399624682,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 187.jpg",0,1,0.5879249399624683,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 188.jpg",0,1,0.582811890762432,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 189.jpg",0,1,0.5869516868246378,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 190.jpg",0,1,0.5865031363704882,0
@@ -1536,7 +1536,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 201.jpg",0,1,0.7125208941610406,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 202.jpg",0,1,0.7112196887921393,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 203.jpg",0,1,0.7034197252029444,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 204.jpg",0,1,0.6188854296917339,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 204.jpg",0,1,0.6188854296917338,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 205.jpg",0,1,0.7061365123179841,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 206.jpg",0,1,0.7103185750198441,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 207.jpg",0,1,0.7245879700775544,0
@@ -1614,7 +1614,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1/Normal T1/T
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 279.jpg",0,1,0.7738828283548697,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 280.jpg",0,1,0.7403781137720464,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 281.jpg",0,1,0.6704378375495754,0
-"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 282.jpg",0,1,0.653075395552987,0
+"Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 282.jpg",0,1,0.6530753955529869,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 283.jpg",0,1,0.678574173728276,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 284.jpg",0,1,0.6594936710531485,0
 "Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T1C+/Normal T1C+/T1C+ - MRI brain - normal (70-year-old) ventricle , brainstem 285.jpg",0,1,0.6934417567455183,0
@@ -1646,7 +1646,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 142.jpg,0,1,0.9240628298098618,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 143.jpg,0,1,0.8297667594303895,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 144.jpg,0,1,0.8407123028539533,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 145.jpg,0,1,0.8429860247831781,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 145.jpg,0,1,0.8429860247831779,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 146.jpg,0,1,0.8639199950230184,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 147.jpg,0,1,0.8992672407781126,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 148.jpg,0,1,0.8835927134247954,0
@@ -1661,7 +1661,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 157.jpg,0,1,0.9663714908297792,1
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 158.jpg,0,1,0.9230236083839748,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 159.jpg,0,1,0.9371230956269367,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 160.jpg,0,1,0.9009785989797188,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 160.jpg,0,1,0.9009785989797189,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 161.jpg,0,1,0.9126409913841925,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 162.jpg,0,1,0.9031734840590918,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 163.jpg,0,1,0.8562256179398934,0
@@ -1679,12 +1679,12 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 175.jpg,0,1,0.6579907104245395,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 176.jpg,0,1,0.5842641277899832,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 177.jpg,0,1,0.6319530606242512,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 178.jpg,0,1,0.6162010718699368,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 178.jpg,0,1,0.6162010718699367,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 179.jpg,0,1,0.5588905785499306,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 180.jpg,0,0,0.4913065114274746,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 181.jpg,0,1,0.6243682652350444,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 182.jpg,0,1,0.6643135927902694,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 183.jpg,0,0,0.4571158886710866,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 183.jpg,0,0,0.45711588867108655,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 184.jpg,0,1,0.5461658133600027,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 185.jpg,0,0,0.44196148293904847,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal brain MRI 186.jpg,0,0,0.481104846109676,0
@@ -1729,13 +1729,13 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 066.jpg,0,1,0.8035425977533894,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 067.jpg,0,1,0.80524702050274,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 068.jpg,0,1,0.8412147240144408,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 069.jpg,0,1,0.9131409459827954,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 069.jpg,0,1,0.9131409459827955,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 070.jpg,0,1,0.829156502940611,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 071.jpg,0,1,0.8819354236655468,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 072.jpg,0,1,0.887481025258181,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 073.jpg,0,1,0.884535069805099,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 074.jpg,0,1,0.8693542425661063,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 075.jpg,0,1,0.8229314420803782,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 075.jpg,0,1,0.8229314420803783,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 076.jpg,0,1,0.8421469465599497,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 077.jpg,0,1,0.831680354548005,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain brainstem 078.jpg,0,1,0.8125206279568842,0
@@ -1756,7 +1756,7 @@ Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 011.jpg,0,1,0.6842945127816432,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 012.jpg,0,1,0.7871185629606294,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 013.jpg,0,1,0.7294343766597214,0
-Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 014.jpg,0,1,0.635982142776835,0
+Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 014.jpg,0,1,0.6359821427768348,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 015.jpg,0,1,0.6545166380956029,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 016.jpg,0,1,0.6111561700806536,0
 Datasets/Brain Tumor 12K Mri Images/Images_/Images_/Normal/Normal T2/Normal T2/T2 - Normal MRI brain including MR venogram pituitary fossa 017.jpg,0,1,0.5792090274760191,0
