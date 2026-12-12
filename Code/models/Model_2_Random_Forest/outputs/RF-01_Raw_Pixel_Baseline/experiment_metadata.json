@@ -4,7 +4,7 @@
     "model_number": 2,
     "task": "Binary Brain Tumor Classification",
     "experiment_status": "Exploratory baseline",
-    "timestamp_utc": "2026-12-12T19:03:16.040767+00:00",
+    "timestamp_utc": "2026-12-12T19:42:52.259166+00:00",
     "random_seed": 42,
     "total_images": 11520,
     "training_images": 8037,
@@ -55,8 +55,8 @@
         "verbose": 0,
         "warm_start": false
     },
-    "training_time_seconds": 6.465837600000668,
-    "feature_extraction_time_seconds": 187.51185009998153,
+    "training_time_seconds": 6.85739960000501,
+    "feature_extraction_time_seconds": 229.40029190000496,
     "average_tree_depth": 46.95,
     "average_tree_leaves": 165.0,
     "default_threshold": 0.5,
@@ -87,7 +87,7 @@
         "ROC-AUC": 0.7539648120444344,
         "Average Precision": 0.917257401800829,
         "False Positive Rate": 0.9691011235955056,
-        "False Negative Rate": 0.027620396600566588
+        "False Negative Rate": 0.02762039660056657
     },
     "optimized_validation_metrics": {
         "Accuracy": 0.6730769230769231,
@@ -102,7 +102,6 @@
         "python": "3.11.7",
         "numpy": "1.24.3",
         "pandas": "2.1.4",
-        "scikit_learn": "1.2.2",
-        "joblib": "1.2.0"
+        "scikit_learn": "1.2.2"
     }
 }
