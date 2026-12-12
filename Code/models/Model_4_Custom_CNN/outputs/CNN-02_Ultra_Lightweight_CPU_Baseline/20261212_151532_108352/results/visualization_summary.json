@@ -1,0 +1,27 @@
+{
+    "experiment_name": "CNN-02_Ultra_Lightweight_CPU_Baseline",
+    "run_id": "20261212_151532_108352",
+    "best_epoch": 5,
+    "figure_directory": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures",
+    "figure_dpi": 300,
+    "figure_count": 6,
+    "exported_file_count": 12,
+    "formats": [
+        "PNG",
+        "PDF"
+    ],
+    "files": [
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\01_cnn_segmentation_learning_curves.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\01_cnn_segmentation_learning_curves.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\02_cnn_pixel_performance_curves.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\02_cnn_pixel_performance_curves.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\03_cnn_validation_test_comparison.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\03_cnn_validation_test_comparison.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\04_cnn_generalization_differences.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\04_cnn_generalization_differences.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\05_cnn_segmentation_error_rates.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\05_cnn_segmentation_error_rates.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\06_cnn_computational_performance.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\06_cnn_computational_performance.pdf"
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "experiment_name": "CNN-02_Ultra_Lightweight_CPU_Baseline",
+    "run_id": "20261212_151532_108352",
+    "dataset": "validation",
+    "segmentation_threshold": 0.5,
+    "evaluated_images": 1710,
+    "tumor_positive_images": 1354,
+    "non_tumor_images": 356,
+    "mean_positive_dice": 0.435760910899047,
+    "median_positive_dice": 0.44351416825117784,
+    "mean_positive_iou": 0.3204700871967554,
+    "median_positive_iou": 0.28494587059041354,
+    "completely_missed_tumor_images": 33,
+    "completely_missed_tumor_rate": 0.024372230428360415,
+    "normal_images_with_false_positive_pixels": 277,
+    "normal_image_false_positive_rate": 0.7780898876404494,
+    "selected_visualization_images": 12,
+    "generated_figures": 6,
+    "exported_figure_files": 12,
+    "evaluation_seconds": 30.019895700010238,
+    "pixel_confusion_matrix": [
+        [
+            82529531,
+            1624992
+        ],
+        [
+            684479,
+            961958
+        ]
+    ],
+    "figure_files": [
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\01_high-performing_tumor_segmentations.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\01_high-performing_tumor_segmentations.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\02_median-performing_tumor_segmentations.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\02_median-performing_tumor_segmentations.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\03_low-performing_tumor_segmentations.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\03_low-performing_tumor_segmentations.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\04_non-tumor_mri_examples.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\04_non-tumor_mri_examples.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\05_individual_segmentation_score_distributions.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\05_individual_segmentation_score_distributions.pdf",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\06_pixel_confusion_matrix.png",
+        "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\06_pixel_confusion_matrix.pdf"
+    ]
+}

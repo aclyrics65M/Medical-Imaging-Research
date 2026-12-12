@@ -1,0 +1,232 @@
+{
+    "model_id": 4,
+    "model_name": "Custom CNN",
+    "experiment_name": "CNN-02_Ultra_Lightweight_CPU_Baseline",
+    "run_id": "20261212_151532_108352",
+    "task": "Binary Brain Tumor Segmentation",
+    "experiment_status": "completed",
+    "completion_timestamp": "2026-12-12T17:25:22.076852",
+    "architecture": {
+        "input_shape": [
+            224,
+            224,
+            1
+        ],
+        "encoder_filters": [
+            8,
+            16,
+            32
+        ],
+        "bottleneck_filters": 64,
+        "decoder_filters": [
+            32,
+            16,
+            8
+        ],
+        "dropout_rate": 0.3,
+        "skip_connections": false,
+        "total_parameters": 110929,
+        "trainable_parameters": 110225,
+        "non_trainable_parameters": 704
+    },
+    "dataset": {
+        "eligible_images": 10625,
+        "training_images": 7285,
+        "validation_images": 1710,
+        "testing_images": 1630,
+        "excluded_images": 895
+    },
+    "training": {
+        "experiment_name": "CNN-02_Ultra_Lightweight_CPU_Baseline",
+        "run_id": "20261212_151532_108352",
+        "training_started": "2026-12-12T15:17:20.126363",
+        "training_finished": "2026-12-12T17:16:36.408896",
+        "maximum_epochs": 5,
+        "completed_epochs": 5,
+        "best_epoch": 5,
+        "best_validation_positive_dice": 0.43576112389564514,
+        "training_duration_seconds": 7156.282636799995,
+        "training_duration_minutes": 119.27137727999992,
+        "training_duration_hours": 1.9878562879999986,
+        "average_epoch_seconds": 1431.256527359999,
+        "training_images": 7285,
+        "validation_images": 1710,
+        "testing_images": 1630,
+        "stopped_before_maximum_epochs": false,
+        "best_epoch_metrics": {
+            "epoch": 5.0,
+            "loss": 0.3915487229824066,
+            "dice": 0.40510308742523193,
+            "iou": 0.3110088109970093,
+            "positive_dice": 0.4312790036201477,
+            "positive_iou": 0.3258536458015442,
+            "precision": 0.43769899010658264,
+            "sensitivity": 0.51376873254776,
+            "specificity": 0.9855185151100159,
+            "pixel_accuracy": 0.9753900766372681,
+            "val_loss": 0.40011757612228394,
+            "val_dice": 0.39124009013175964,
+            "val_iou": 0.29995113611221313,
+            "val_positive_dice": 0.43576112389564514,
+            "val_positive_iou": 0.32047003507614136,
+            "val_precision": 0.37185025215148926,
+            "val_sensitivity": 0.5842664837837219,
+            "val_specificity": 0.9806903600692749,
+            "val_pixel_accuracy": 0.9730833768844604,
+            "lr": 9.999999747378752e-05
+        },
+        "test_set_evaluated": false
+    },
+    "evaluation": {
+        "segmentation_threshold": 0.5,
+        "validation_results": {
+            "loss": 0.40011757612228394,
+            "dice": 0.39124009013175964,
+            "iou": 0.29995113611221313,
+            "positive_dice": 0.43576112389564514,
+            "positive_iou": 0.32047003507614136,
+            "precision": 0.37185025215148926,
+            "sensitivity": 0.5842664837837219,
+            "specificity": 0.9806903600692749,
+            "pixel_accuracy": 0.9730833768844604,
+            "balanced_accuracy": 0.7824784219264984,
+            "false_positive_rate": 0.019309639930725098,
+            "false_negative_rate": 0.4157335162162781,
+            "images": 1710,
+            "evaluation_seconds": 21.728155199991306,
+            "evaluation_minutes": 0.3621359199998551,
+            "images_per_second": 78.69973240989572,
+            "milliseconds_per_image": 12.706523508766846
+        },
+        "test_results": {
+            "loss": 0.38377007842063904,
+            "dice": 0.3946513235569,
+            "iou": 0.2880401313304901,
+            "positive_dice": 0.40794000029563904,
+            "positive_iou": 0.2973953187465668,
+            "precision": 0.377695232629776,
+            "sensitivity": 0.569182813167572,
+            "specificity": 0.9766886234283447,
+            "pixel_accuracy": 0.9668048620223999,
+            "balanced_accuracy": 0.7729357182979584,
+            "false_positive_rate": 0.023311376571655273,
+            "false_negative_rate": 0.430817186832428,
+            "images": 1630,
+            "evaluation_seconds": 16.248615500022424,
+            "evaluation_minutes": 0.2708102583337071,
+            "images_per_second": 100.31623925113807,
+            "milliseconds_per_image": 9.968475766884923
+        },
+        "positive_dice_generalization_gap": 0.027821123600006104,
+        "positive_iou_generalization_gap": 0.023074716329574585
+    },
+    "qualitative_analysis": {
+        "experiment_name": "CNN-02_Ultra_Lightweight_CPU_Baseline",
+        "run_id": "20261212_151532_108352",
+        "dataset": "validation",
+        "segmentation_threshold": 0.5,
+        "evaluated_images": 1710,
+        "tumor_positive_images": 1354,
+        "non_tumor_images": 356,
+        "mean_positive_dice": 0.435760910899047,
+        "median_positive_dice": 0.44351416825117784,
+        "mean_positive_iou": 0.3204700871967554,
+        "median_positive_iou": 0.28494587059041354,
+        "completely_missed_tumor_images": 33,
+        "completely_missed_tumor_rate": 0.024372230428360415,
+        "normal_images_with_false_positive_pixels": 277,
+        "normal_image_false_positive_rate": 0.7780898876404494,
+        "selected_visualization_images": 12,
+        "generated_figures": 6,
+        "exported_figure_files": 12,
+        "evaluation_seconds": 30.019895700010238,
+        "pixel_confusion_matrix": [
+            [
+                82529531,
+                1624992
+            ],
+            [
+                684479,
+                961958
+            ]
+        ],
+        "figure_files": [
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\01_high-performing_tumor_segmentations.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\01_high-performing_tumor_segmentations.pdf",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\02_median-performing_tumor_segmentations.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\02_median-performing_tumor_segmentations.pdf",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\03_low-performing_tumor_segmentations.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\03_low-performing_tumor_segmentations.pdf",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\04_non-tumor_mri_examples.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\04_non-tumor_mri_examples.pdf",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\05_individual_segmentation_score_distributions.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\05_individual_segmentation_score_distributions.pdf",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\06_pixel_confusion_matrix.png",
+            "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\figures\\segmentation_examples\\06_pixel_confusion_matrix.pdf"
+        ]
+    },
+    "visualizations": {
+        "quantitative_figures": 6,
+        "qualitative_figures": 6,
+        "total_figure_files": 24
+    },
+    "serialization_verification": {
+        "model_reloaded_successfully": true,
+        "architecture_verified": true,
+        "weights_identical": true,
+        "predictions_consistent": true,
+        "verification_images": 2,
+        "maximum_prediction_difference": 0.0
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "python_version": "3.11.7",
+        "tensorflow_version": "2.13.1",
+        "numpy_version": "1.24.3",
+        "pandas_version": "2.1.4",
+        "operating_system": "Windows-10-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "shared_preprocessing": true,
+        "image_size": [
+            224,
+            224
+        ],
+        "input_shape": [
+            224,
+            224,
+            1
+        ],
+        "use_clahe": false,
+        "augmentation_enabled": true,
+        "horizontal_flip": true,
+        "brightness_augmentation": true,
+        "brightness_delta": 0.05,
+        "master_manifest": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\preprocessing\\manifests\\brain_mri_master_manifest.csv",
+        "shared_split_manifest": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\preprocessing\\manifests\\brain_mri_split_manifest.csv",
+        "segmentation_split_manifest": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\data\\brain_mri_segmentation_split_manifest.csv",
+        "shared_split_manifest_sha256": "f895f2ff3826962ef1c99ab213e683c2441c2c4a227e11469a03d9e588a1c362",
+        "segmentation_split_manifest_sha256": "6715061a147046bc9c8048316aae103ad6539027720222ecb06ec3d171b67347",
+        "threshold_optimized": false,
+        "patient_level_independence_verified": false,
+        "external_validation_completed": false
+    },
+    "methodological_limitations": [
+        "Preliminary five-epoch CPU baseline experiment.",
+        "Patient-level independence has not been verified.",
+        "Dataset partitioning uses provisional MRI series groups.",
+        "Images without eligible segmentation annotations were excluded.",
+        "Segmentation performance is evaluated at a fixed probability threshold of 0.5.",
+        "Pixel accuracy may be inflated by background pixel predominance.",
+        "External clinical dataset validation has not been performed.",
+        "Probability calibration has not been evaluated.",
+        "Segmentation metrics are not directly comparable to image-level classification metrics.",
+        "The model is intended for research purposes and is not clinically validated."
+    ],
+    "artifacts": {
+        "final_model": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\models\\custom_cnn_final.keras",
+        "final_weights": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\models\\custom_cnn_final.weights.h5",
+        "final_architecture": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\models\\custom_cnn_final_architecture.json",
+        "final_performance": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\final_results\\custom_cnn_final_performance.csv",
+        "model_comparison": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\models\\Model_4_Custom_CNN\\outputs\\CNN-02_Ultra_Lightweight_CPU_Baseline\\20261212_151532_108352\\final_results\\custom_cnn_model_comparison.csv"
+    }
+}

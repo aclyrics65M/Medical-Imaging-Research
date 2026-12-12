@@ -4,144 +4,144 @@ _________________________________________________________________
 =================================================================
  mri_input (InputLayer)      [(None, 224, 224, 1)]     0         
                                                                  
- encoder_1_conv1 (Conv2D)    (None, 224, 224, 32)      288       
+ encoder_1_conv1 (Conv2D)    (None, 224, 224, 8)       72        
                                                                  
- encoder_1_bn1 (BatchNormal  (None, 224, 224, 32)      128       
+ encoder_1_bn1 (BatchNormal  (None, 224, 224, 8)       32        
  ization)                                                        
                                                                  
- encoder_1_relu1 (Activatio  (None, 224, 224, 32)      0         
+ encoder_1_relu1 (Activatio  (None, 224, 224, 8)       0         
  n)                                                              
                                                                  
- encoder_1_conv2 (Conv2D)    (None, 224, 224, 32)      9216      
+ encoder_1_conv2 (Conv2D)    (None, 224, 224, 8)       576       
                                                                  
- encoder_1_bn2 (BatchNormal  (None, 224, 224, 32)      128       
+ encoder_1_bn2 (BatchNormal  (None, 224, 224, 8)       32        
  ization)                                                        
                                                                  
- encoder_1_relu2 (Activatio  (None, 224, 224, 32)      0         
+ encoder_1_relu2 (Activatio  (None, 224, 224, 8)       0         
  n)                                                              
                                                                  
- encoder_1_pool (MaxPooling  (None, 112, 112, 32)      0         
+ encoder_1_pool (MaxPooling  (None, 112, 112, 8)       0         
  2D)                                                             
                                                                  
- encoder_2_conv1 (Conv2D)    (None, 112, 112, 64)      18432     
+ encoder_2_conv1 (Conv2D)    (None, 112, 112, 16)      1152      
                                                                  
- encoder_2_bn1 (BatchNormal  (None, 112, 112, 64)      256       
+ encoder_2_bn1 (BatchNormal  (None, 112, 112, 16)      64        
  ization)                                                        
                                                                  
- encoder_2_relu1 (Activatio  (None, 112, 112, 64)      0         
+ encoder_2_relu1 (Activatio  (None, 112, 112, 16)      0         
  n)                                                              
                                                                  
- encoder_2_conv2 (Conv2D)    (None, 112, 112, 64)      36864     
+ encoder_2_conv2 (Conv2D)    (None, 112, 112, 16)      2304      
                                                                  
- encoder_2_bn2 (BatchNormal  (None, 112, 112, 64)      256       
+ encoder_2_bn2 (BatchNormal  (None, 112, 112, 16)      64        
  ization)                                                        
                                                                  
- encoder_2_relu2 (Activatio  (None, 112, 112, 64)      0         
+ encoder_2_relu2 (Activatio  (None, 112, 112, 16)      0         
  n)                                                              
                                                                  
- encoder_2_pool (MaxPooling  (None, 56, 56, 64)        0         
+ encoder_2_pool (MaxPooling  (None, 56, 56, 16)        0         
  2D)                                                             
                                                                  
- encoder_3_conv1 (Conv2D)    (None, 56, 56, 128)       73728     
+ encoder_3_conv1 (Conv2D)    (None, 56, 56, 32)        4608      
                                                                  
- encoder_3_bn1 (BatchNormal  (None, 56, 56, 128)       512       
+ encoder_3_bn1 (BatchNormal  (None, 56, 56, 32)        128       
  ization)                                                        
                                                                  
- encoder_3_relu1 (Activatio  (None, 56, 56, 128)       0         
+ encoder_3_relu1 (Activatio  (None, 56, 56, 32)        0         
  n)                                                              
                                                                  
- encoder_3_conv2 (Conv2D)    (None, 56, 56, 128)       147456    
+ encoder_3_conv2 (Conv2D)    (None, 56, 56, 32)        9216      
                                                                  
- encoder_3_bn2 (BatchNormal  (None, 56, 56, 128)       512       
+ encoder_3_bn2 (BatchNormal  (None, 56, 56, 32)        128       
  ization)                                                        
                                                                  
- encoder_3_relu2 (Activatio  (None, 56, 56, 128)       0         
+ encoder_3_relu2 (Activatio  (None, 56, 56, 32)        0         
  n)                                                              
                                                                  
- encoder_3_pool (MaxPooling  (None, 28, 28, 128)       0         
+ encoder_3_pool (MaxPooling  (None, 28, 28, 32)        0         
  2D)                                                             
                                                                  
- bottleneck_conv1 (Conv2D)   (None, 28, 28, 256)       294912    
+ bottleneck_conv1 (Conv2D)   (None, 28, 28, 64)        18432     
                                                                  
- bottleneck_bn1 (BatchNorma  (None, 28, 28, 256)       1024      
+ bottleneck_bn1 (BatchNorma  (None, 28, 28, 64)        256       
  lization)                                                       
                                                                  
- bottleneck_relu1 (Activati  (None, 28, 28, 256)       0         
+ bottleneck_relu1 (Activati  (None, 28, 28, 64)        0         
  on)                                                             
                                                                  
- bottleneck_conv2 (Conv2D)   (None, 28, 28, 256)       589824    
+ bottleneck_conv2 (Conv2D)   (None, 28, 28, 64)        36864     
                                                                  
- bottleneck_bn2 (BatchNorma  (None, 28, 28, 256)       1024      
+ bottleneck_bn2 (BatchNorma  (None, 28, 28, 64)        256       
  lization)                                                       
                                                                  
- bottleneck_relu2 (Activati  (None, 28, 28, 256)       0         
+ bottleneck_relu2 (Activati  (None, 28, 28, 64)        0         
  on)                                                             
                                                                  
- bottleneck_dropout (Spatia  (None, 28, 28, 256)       0         
+ bottleneck_dropout (Spatia  (None, 28, 28, 64)        0         
  lDropout2D)                                                     
                                                                  
- decoder_1_upsampling (UpSa  (None, 56, 56, 256)       0         
+ decoder_1_upsampling (UpSa  (None, 56, 56, 64)        0         
  mpling2D)                                                       
                                                                  
- decoder_1_conv1 (Conv2D)    (None, 56, 56, 128)       294912    
+ decoder_1_conv1 (Conv2D)    (None, 56, 56, 32)        18432     
                                                                  
- decoder_1_bn1 (BatchNormal  (None, 56, 56, 128)       512       
+ decoder_1_bn1 (BatchNormal  (None, 56, 56, 32)        128       
  ization)                                                        
                                                                  
- decoder_1_relu1 (Activatio  (None, 56, 56, 128)       0         
+ decoder_1_relu1 (Activatio  (None, 56, 56, 32)        0         
  n)                                                              
                                                                  
- decoder_1_conv2 (Conv2D)    (None, 56, 56, 128)       147456    
+ decoder_1_conv2 (Conv2D)    (None, 56, 56, 32)        9216      
                                                                  
- decoder_1_bn2 (BatchNormal  (None, 56, 56, 128)       512       
+ decoder_1_bn2 (BatchNormal  (None, 56, 56, 32)        128       
  ization)                                                        
                                                                  
- decoder_1_relu2 (Activatio  (None, 56, 56, 128)       0         
+ decoder_1_relu2 (Activatio  (None, 56, 56, 32)        0         
  n)                                                              
                                                                  
- decoder_2_upsampling (UpSa  (None, 112, 112, 128)     0         
+ decoder_2_upsampling (UpSa  (None, 112, 112, 32)      0         
  mpling2D)                                                       
                                                                  
- decoder_2_conv1 (Conv2D)    (None, 112, 112, 64)      73728     
+ decoder_2_conv1 (Conv2D)    (None, 112, 112, 16)      4608      
                                                                  
- decoder_2_bn1 (BatchNormal  (None, 112, 112, 64)      256       
+ decoder_2_bn1 (BatchNormal  (None, 112, 112, 16)      64        
  ization)                                                        
                                                                  
- decoder_2_relu1 (Activatio  (None, 112, 112, 64)      0         
+ decoder_2_relu1 (Activatio  (None, 112, 112, 16)      0         
  n)                                                              
                                                                  
- decoder_2_conv2 (Conv2D)    (None, 112, 112, 64)      36864     
+ decoder_2_conv2 (Conv2D)    (None, 112, 112, 16)      2304      
                                                                  
- decoder_2_bn2 (BatchNormal  (None, 112, 112, 64)      256       
+ decoder_2_bn2 (BatchNormal  (None, 112, 112, 16)      64        
  ization)                                                        
                                                                  
- decoder_2_relu2 (Activatio  (None, 112, 112, 64)      0         
+ decoder_2_relu2 (Activatio  (None, 112, 112, 16)      0         
  n)                                                              
                                                                  
- decoder_3_upsampling (UpSa  (None, 224, 224, 64)      0         
+ decoder_3_upsampling (UpSa  (None, 224, 224, 16)      0         
  mpling2D)                                                       
                                                                  
- decoder_3_conv1 (Conv2D)    (None, 224, 224, 32)      18432     
+ decoder_3_conv1 (Conv2D)    (None, 224, 224, 8)       1152      
                                                                  
- decoder_3_bn1 (BatchNormal  (None, 224, 224, 32)      128       
+ decoder_3_bn1 (BatchNormal  (None, 224, 224, 8)       32        
  ization)                                                        
                                                                  
- decoder_3_relu1 (Activatio  (None, 224, 224, 32)      0         
+ decoder_3_relu1 (Activatio  (None, 224, 224, 8)       0         
  n)                                                              
                                                                  
- decoder_3_conv2 (Conv2D)    (None, 224, 224, 32)      9216      
+ decoder_3_conv2 (Conv2D)    (None, 224, 224, 8)       576       
                                                                  
- decoder_3_bn2 (BatchNormal  (None, 224, 224, 32)      128       
+ decoder_3_bn2 (BatchNormal  (None, 224, 224, 8)       32        
  ization)                                                        
                                                                  
- decoder_3_relu2 (Activatio  (None, 224, 224, 32)      0         
+ decoder_3_relu2 (Activatio  (None, 224, 224, 8)       0         
  n)                                                              
                                                                  
- tumor_segmentation_output   (None, 224, 224, 1)       33        
+ tumor_segmentation_output   (None, 224, 224, 1)       9         
  (Conv2D)                                                        
                                                                  
 =================================================================
-Total params: 1756993 (6.70 MB)
-Trainable params: 1754177 (6.69 MB)
-Non-trainable params: 2816 (11.00 KB)
+Total params: 110929 (433.32 KB)
+Trainable params: 110225 (430.57 KB)
+Non-trainable params: 704 (2.75 KB)
 _________________________________________________________________

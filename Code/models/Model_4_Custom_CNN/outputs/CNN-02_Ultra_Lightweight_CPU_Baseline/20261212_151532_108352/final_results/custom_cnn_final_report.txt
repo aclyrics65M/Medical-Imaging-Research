@@ -1,0 +1,69 @@
+======================================================================
+MODEL 4: CUSTOM CNN
+BRAIN TUMOR SEGMENTATION EXPERIMENT
+======================================================================
+Experiment: CNN-02_Ultra_Lightweight_CPU_Baseline
+Run ID: 20261212_151532_108352
+Completed: 2026-12-12T17:25:22.078815
+
+DATASET
+----------------------------------------------------------------------
+Training images: 7,285
+Validation images: 1,710
+Testing images: 1,630
+Excluded images: 895
+
+MODEL ARCHITECTURE
+----------------------------------------------------------------------
+Input shape: (224, 224, 1)
+Total parameters: 110,929
+Trainable parameters: 110,225
+Non-trainable parameters: 704
+
+TRAINING
+----------------------------------------------------------------------
+Completed epochs: 5
+Best epoch: 5
+Training duration: 119.27 minutes
+Segmentation threshold: 0.5
+
+FINAL SEGMENTATION PERFORMANCE
+----------------------------------------------------------------------
+                 Metric  Validation  Testing  Test - Validation
+          BCE-Dice Loss    0.400118 0.383770          -0.016347
+       Dice Coefficient    0.391240 0.394651           0.003411
+Intersection over Union    0.299951 0.288040          -0.011911
+          Positive Dice    0.435761 0.407940          -0.027821
+           Positive IoU    0.320470 0.297395          -0.023075
+              Precision    0.371850 0.377695           0.005845
+            Sensitivity    0.584266 0.569183          -0.015084
+            Specificity    0.980690 0.976689          -0.004002
+         Pixel Accuracy    0.973083 0.966805          -0.006279
+      Balanced Accuracy    0.782478 0.772936          -0.009543
+    False Positive Rate    0.019310 0.023311           0.004002
+    False Negative Rate    0.415734 0.430817           0.015084
+
+SERIALIZATION VERIFICATION
+----------------------------------------------------------------------
+Model successfully reloaded.
+Serialized weights verified identical.
+Reloaded predictions verified consistent.
+
+METHODOLOGICAL LIMITATIONS
+----------------------------------------------------------------------
+- Preliminary five-epoch CPU baseline experiment.
+- Patient-level independence has not been verified.
+- Dataset partitioning uses provisional MRI series groups.
+- Images without eligible segmentation annotations were excluded.
+- Segmentation performance is evaluated at a fixed probability threshold of 0.5.
+- Pixel accuracy may be inflated by background pixel predominance.
+- External clinical dataset validation has not been performed.
+- Probability calibration has not been evaluated.
+- Segmentation metrics are not directly comparable to image-level classification metrics.
+- The model is intended for research purposes and is not clinically validated.
+
+EXPERIMENT STATUS
+----------------------------------------------------------------------
+Completed standalone Custom CNN baseline.
+Research use only.
+======================================================================

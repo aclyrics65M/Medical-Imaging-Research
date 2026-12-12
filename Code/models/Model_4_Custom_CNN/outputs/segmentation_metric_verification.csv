@@ -1,0 +1,7 @@
+Test Case,Dice,IoU,BCE-Dice Loss,Status
+Perfect overlap,1.0,1.0,0.0,Passed
+No overlap,0.0,0.0,8.189546585083008,Passed
+Partial overlap,0.6666666865348816,0.5,2.094785213470459,Passed
+Both masks empty,1.0,1.0,0.0,Passed
+Missed tumor,0.0,0.0,4.356236934661865,Passed
+False-positive tumor,0.0,0.0,4.333309173583984,Passed
