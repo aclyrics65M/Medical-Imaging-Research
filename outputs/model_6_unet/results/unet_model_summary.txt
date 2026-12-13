@@ -1,0 +1,213 @@
+Model: "Model_6_UNet"
+__________________________________________________________________________________________________
+ Layer (type)                Output Shape                 Param #   Connected to                  
+==================================================================================================
+ mri_input (InputLayer)      [(None, 224, 224, 1)]        0         []                            
+                                                                                                  
+ encoder1_conv1 (Conv2D)     (None, 224, 224, 32)         288       ['mri_input[0][0]']           
+                                                                                                  
+ encoder1_bn1 (BatchNormali  (None, 224, 224, 32)         128       ['encoder1_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder1_relu1 (Activation  (None, 224, 224, 32)         0         ['encoder1_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder1_conv2 (Conv2D)     (None, 224, 224, 32)         9216      ['encoder1_relu1[0][0]']      
+                                                                                                  
+ encoder1_bn2 (BatchNormali  (None, 224, 224, 32)         128       ['encoder1_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder1_relu2 (Activation  (None, 224, 224, 32)         0         ['encoder1_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder1_pool (MaxPooling2  (None, 112, 112, 32)         0         ['encoder1_relu2[0][0]']      
+ D)                                                                                               
+                                                                                                  
+ encoder1_dropout (Dropout)  (None, 112, 112, 32)         0         ['encoder1_pool[0][0]']       
+                                                                                                  
+ encoder2_conv1 (Conv2D)     (None, 112, 112, 64)         18432     ['encoder1_dropout[0][0]']    
+                                                                                                  
+ encoder2_bn1 (BatchNormali  (None, 112, 112, 64)         256       ['encoder2_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder2_relu1 (Activation  (None, 112, 112, 64)         0         ['encoder2_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder2_conv2 (Conv2D)     (None, 112, 112, 64)         36864     ['encoder2_relu1[0][0]']      
+                                                                                                  
+ encoder2_bn2 (BatchNormali  (None, 112, 112, 64)         256       ['encoder2_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder2_relu2 (Activation  (None, 112, 112, 64)         0         ['encoder2_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder2_pool (MaxPooling2  (None, 56, 56, 64)           0         ['encoder2_relu2[0][0]']      
+ D)                                                                                               
+                                                                                                  
+ encoder2_dropout (Dropout)  (None, 56, 56, 64)           0         ['encoder2_pool[0][0]']       
+                                                                                                  
+ encoder3_conv1 (Conv2D)     (None, 56, 56, 128)          73728     ['encoder2_dropout[0][0]']    
+                                                                                                  
+ encoder3_bn1 (BatchNormali  (None, 56, 56, 128)          512       ['encoder3_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder3_relu1 (Activation  (None, 56, 56, 128)          0         ['encoder3_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder3_conv2 (Conv2D)     (None, 56, 56, 128)          147456    ['encoder3_relu1[0][0]']      
+                                                                                                  
+ encoder3_bn2 (BatchNormali  (None, 56, 56, 128)          512       ['encoder3_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder3_relu2 (Activation  (None, 56, 56, 128)          0         ['encoder3_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder3_pool (MaxPooling2  (None, 28, 28, 128)          0         ['encoder3_relu2[0][0]']      
+ D)                                                                                               
+                                                                                                  
+ encoder3_dropout (Dropout)  (None, 28, 28, 128)          0         ['encoder3_pool[0][0]']       
+                                                                                                  
+ encoder4_conv1 (Conv2D)     (None, 28, 28, 256)          294912    ['encoder3_dropout[0][0]']    
+                                                                                                  
+ encoder4_bn1 (BatchNormali  (None, 28, 28, 256)          1024      ['encoder4_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder4_relu1 (Activation  (None, 28, 28, 256)          0         ['encoder4_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder4_conv2 (Conv2D)     (None, 28, 28, 256)          589824    ['encoder4_relu1[0][0]']      
+                                                                                                  
+ encoder4_bn2 (BatchNormali  (None, 28, 28, 256)          1024      ['encoder4_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ encoder4_relu2 (Activation  (None, 28, 28, 256)          0         ['encoder4_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ encoder4_pool (MaxPooling2  (None, 14, 14, 256)          0         ['encoder4_relu2[0][0]']      
+ D)                                                                                               
+                                                                                                  
+ encoder4_dropout (Dropout)  (None, 14, 14, 256)          0         ['encoder4_pool[0][0]']       
+                                                                                                  
+ bottleneck_conv1 (Conv2D)   (None, 14, 14, 512)          1179648   ['encoder4_dropout[0][0]']    
+                                                                                                  
+ bottleneck_bn1 (BatchNorma  (None, 14, 14, 512)          2048      ['bottleneck_conv1[0][0]']    
+ lization)                                                                                        
+                                                                                                  
+ bottleneck_relu1 (Activati  (None, 14, 14, 512)          0         ['bottleneck_bn1[0][0]']      
+ on)                                                                                              
+                                                                                                  
+ bottleneck_conv2 (Conv2D)   (None, 14, 14, 512)          2359296   ['bottleneck_relu1[0][0]']    
+                                                                                                  
+ bottleneck_bn2 (BatchNorma  (None, 14, 14, 512)          2048      ['bottleneck_conv2[0][0]']    
+ lization)                                                                                        
+                                                                                                  
+ bottleneck_relu2 (Activati  (None, 14, 14, 512)          0         ['bottleneck_bn2[0][0]']      
+ on)                                                                                              
+                                                                                                  
+ bottleneck_dropout (Dropou  (None, 14, 14, 512)          0         ['bottleneck_relu2[0][0]']    
+ t)                                                                                               
+                                                                                                  
+ decoder4_upsample (Conv2DT  (None, 28, 28, 256)          524544    ['bottleneck_dropout[0][0]']  
+ ranspose)                                                                                        
+                                                                                                  
+ decoder4_skip (Concatenate  (None, 28, 28, 512)          0         ['decoder4_upsample[0][0]',   
+ )                                                                   'encoder4_relu2[0][0]']      
+                                                                                                  
+ decoder4_dropout (Dropout)  (None, 28, 28, 512)          0         ['decoder4_skip[0][0]']       
+                                                                                                  
+ decoder4_conv1 (Conv2D)     (None, 28, 28, 256)          1179648   ['decoder4_dropout[0][0]']    
+                                                                                                  
+ decoder4_bn1 (BatchNormali  (None, 28, 28, 256)          1024      ['decoder4_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder4_relu1 (Activation  (None, 28, 28, 256)          0         ['decoder4_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder4_conv2 (Conv2D)     (None, 28, 28, 256)          589824    ['decoder4_relu1[0][0]']      
+                                                                                                  
+ decoder4_bn2 (BatchNormali  (None, 28, 28, 256)          1024      ['decoder4_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder4_relu2 (Activation  (None, 28, 28, 256)          0         ['decoder4_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder3_upsample (Conv2DT  (None, 56, 56, 128)          131200    ['decoder4_relu2[0][0]']      
+ ranspose)                                                                                        
+                                                                                                  
+ decoder3_skip (Concatenate  (None, 56, 56, 256)          0         ['decoder3_upsample[0][0]',   
+ )                                                                   'encoder3_relu2[0][0]']      
+                                                                                                  
+ decoder3_dropout (Dropout)  (None, 56, 56, 256)          0         ['decoder3_skip[0][0]']       
+                                                                                                  
+ decoder3_conv1 (Conv2D)     (None, 56, 56, 128)          294912    ['decoder3_dropout[0][0]']    
+                                                                                                  
+ decoder3_bn1 (BatchNormali  (None, 56, 56, 128)          512       ['decoder3_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder3_relu1 (Activation  (None, 56, 56, 128)          0         ['decoder3_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder3_conv2 (Conv2D)     (None, 56, 56, 128)          147456    ['decoder3_relu1[0][0]']      
+                                                                                                  
+ decoder3_bn2 (BatchNormali  (None, 56, 56, 128)          512       ['decoder3_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder3_relu2 (Activation  (None, 56, 56, 128)          0         ['decoder3_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder2_upsample (Conv2DT  (None, 112, 112, 64)         32832     ['decoder3_relu2[0][0]']      
+ ranspose)                                                                                        
+                                                                                                  
+ decoder2_skip (Concatenate  (None, 112, 112, 128)        0         ['decoder2_upsample[0][0]',   
+ )                                                                   'encoder2_relu2[0][0]']      
+                                                                                                  
+ decoder2_dropout (Dropout)  (None, 112, 112, 128)        0         ['decoder2_skip[0][0]']       
+                                                                                                  
+ decoder2_conv1 (Conv2D)     (None, 112, 112, 64)         73728     ['decoder2_dropout[0][0]']    
+                                                                                                  
+ decoder2_bn1 (BatchNormali  (None, 112, 112, 64)         256       ['decoder2_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder2_relu1 (Activation  (None, 112, 112, 64)         0         ['decoder2_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder2_conv2 (Conv2D)     (None, 112, 112, 64)         36864     ['decoder2_relu1[0][0]']      
+                                                                                                  
+ decoder2_bn2 (BatchNormali  (None, 112, 112, 64)         256       ['decoder2_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder2_relu2 (Activation  (None, 112, 112, 64)         0         ['decoder2_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder1_upsample (Conv2DT  (None, 224, 224, 32)         8224      ['decoder2_relu2[0][0]']      
+ ranspose)                                                                                        
+                                                                                                  
+ decoder1_skip (Concatenate  (None, 224, 224, 64)         0         ['decoder1_upsample[0][0]',   
+ )                                                                   'encoder1_relu2[0][0]']      
+                                                                                                  
+ decoder1_dropout (Dropout)  (None, 224, 224, 64)         0         ['decoder1_skip[0][0]']       
+                                                                                                  
+ decoder1_conv1 (Conv2D)     (None, 224, 224, 32)         18432     ['decoder1_dropout[0][0]']    
+                                                                                                  
+ decoder1_bn1 (BatchNormali  (None, 224, 224, 32)         128       ['decoder1_conv1[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder1_relu1 (Activation  (None, 224, 224, 32)         0         ['decoder1_bn1[0][0]']        
+ )                                                                                                
+                                                                                                  
+ decoder1_conv2 (Conv2D)     (None, 224, 224, 32)         9216      ['decoder1_relu1[0][0]']      
+                                                                                                  
+ decoder1_bn2 (BatchNormali  (None, 224, 224, 32)         128       ['decoder1_conv2[0][0]']      
+ zation)                                                                                          
+                                                                                                  
+ decoder1_relu2 (Activation  (None, 224, 224, 32)         0         ['decoder1_bn2[0][0]']        
+ )                                                                                                
+                                                                                                  
+ segmentation_output (Conv2  (None, 224, 224, 1)          33        ['decoder1_relu2[0][0]']      
+ D)                                                                                               
+                                                                                                  
+==================================================================================================
+Total params: 7768353 (29.63 MB)
+Trainable params: 7762465 (29.61 MB)
+Non-trainable params: 5888 (23.00 KB)
+__________________________________________________________________________________________________

@@ -1,0 +1,9 @@
+Layer Type,Layer Count
+Conv2D,19
+BatchNormalization,18
+Activation,18
+Dropout,9
+MaxPooling2D,4
+Conv2DTranspose,4
+Concatenate,4
+InputLayer,1

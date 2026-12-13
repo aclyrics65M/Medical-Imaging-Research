@@ -1,0 +1,4 @@
+Loss Function,Perfect Prediction,Imperfect Prediction
+Binary Cross-Entropy,0.0,0.5827459096908569
+Dice Loss,0.0,0.36585360765457153
+Combined BCE-Dice Loss,0.0,0.47429975867271423

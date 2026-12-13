@@ -1,0 +1,1 @@
+dataset_index,image_path,mask_path,label,tumor_type,foreground_pixels,foreground_fraction,valid,issues

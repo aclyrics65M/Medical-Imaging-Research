@@ -1,0 +1,7 @@
+Tumor Type,MRI Shape,Mask Shape,MRI Data Type,Mask Data Type,MRI Minimum,MRI Maximum,Mask Values,Foreground (%)
+Schwannoma,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,"[0.0, 1.0]",0.6337691098451614
+Glioblastoma,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,"[0.0, 1.0]",3.79464291036129
+Medulloblastoma,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,"[0.0, 1.0]",2.94363833963871
+Meningioma,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,"[0.0, 1.0]",2.2819675505161285
+Normal,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,[0.0],0.0
+Normal,"(224, 224, 1)","(224, 224, 1)",float32,float32,0.0,1.0,[0.0],0.0

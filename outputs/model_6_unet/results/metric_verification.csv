@@ -1,0 +1,14 @@
+Metric,Test Value
+accuracy,0.5
+balanced_accuracy,0.5
+precision,0.5
+sensitivity,0.5
+specificity,0.5
+f1_score,0.5
+dice_coefficient,0.5
+iou,0.3333333432674408
+npv,0.5
+roc_auc,0.75
+pr_auc,0.7972674369812012
+binary_cross_entropy,0.5827459096908569
+dice_loss,0.36585360765457153

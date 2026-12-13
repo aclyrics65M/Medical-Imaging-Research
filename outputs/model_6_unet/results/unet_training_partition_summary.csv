@@ -1,0 +1,4 @@
+Partition,MRI Images,Unique Series,Tumor Images,Normal Images,Dataset Percentage,Batches
+Training,7285,535,6502,783,68.56470588235294,456
+Validation,1710,121,1354,356,16.094117647058823,107
+Testing,1630,118,1572,58,15.341176470588236,102

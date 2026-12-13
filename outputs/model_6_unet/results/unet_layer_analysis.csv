@@ -1,0 +1,78 @@
+Layer Index,Layer Name,Layer Type,Architecture Stage,Output Shape,Trainable Parameters,Non-Trainable Parameters,Total Parameters
+0,mri_input,InputLayer,Input,"(None, 224, 224, 1)",0,0,0
+1,encoder1_conv1,Conv2D,Encoder 1,"(None, 224, 224, 32)",288,0,288
+2,encoder1_bn1,BatchNormalization,Encoder 1,"(None, 224, 224, 32)",64,64,128
+3,encoder1_relu1,Activation,Encoder 1,"(None, 224, 224, 32)",0,0,0
+4,encoder1_conv2,Conv2D,Encoder 1,"(None, 224, 224, 32)",9216,0,9216
+5,encoder1_bn2,BatchNormalization,Encoder 1,"(None, 224, 224, 32)",64,64,128
+6,encoder1_relu2,Activation,Encoder 1,"(None, 224, 224, 32)",0,0,0
+7,encoder1_pool,MaxPooling2D,Encoder 1,"(None, 112, 112, 32)",0,0,0
+8,encoder1_dropout,Dropout,Encoder 1,"(None, 112, 112, 32)",0,0,0
+9,encoder2_conv1,Conv2D,Encoder 2,"(None, 112, 112, 64)",18432,0,18432
+10,encoder2_bn1,BatchNormalization,Encoder 2,"(None, 112, 112, 64)",128,128,256
+11,encoder2_relu1,Activation,Encoder 2,"(None, 112, 112, 64)",0,0,0
+12,encoder2_conv2,Conv2D,Encoder 2,"(None, 112, 112, 64)",36864,0,36864
+13,encoder2_bn2,BatchNormalization,Encoder 2,"(None, 112, 112, 64)",128,128,256
+14,encoder2_relu2,Activation,Encoder 2,"(None, 112, 112, 64)",0,0,0
+15,encoder2_pool,MaxPooling2D,Encoder 2,"(None, 56, 56, 64)",0,0,0
+16,encoder2_dropout,Dropout,Encoder 2,"(None, 56, 56, 64)",0,0,0
+17,encoder3_conv1,Conv2D,Encoder 3,"(None, 56, 56, 128)",73728,0,73728
+18,encoder3_bn1,BatchNormalization,Encoder 3,"(None, 56, 56, 128)",256,256,512
+19,encoder3_relu1,Activation,Encoder 3,"(None, 56, 56, 128)",0,0,0
+20,encoder3_conv2,Conv2D,Encoder 3,"(None, 56, 56, 128)",147456,0,147456
+21,encoder3_bn2,BatchNormalization,Encoder 3,"(None, 56, 56, 128)",256,256,512
+22,encoder3_relu2,Activation,Encoder 3,"(None, 56, 56, 128)",0,0,0
+23,encoder3_pool,MaxPooling2D,Encoder 3,"(None, 28, 28, 128)",0,0,0
+24,encoder3_dropout,Dropout,Encoder 3,"(None, 28, 28, 128)",0,0,0
+25,encoder4_conv1,Conv2D,Encoder 4,"(None, 28, 28, 256)",294912,0,294912
+26,encoder4_bn1,BatchNormalization,Encoder 4,"(None, 28, 28, 256)",512,512,1024
+27,encoder4_relu1,Activation,Encoder 4,"(None, 28, 28, 256)",0,0,0
+28,encoder4_conv2,Conv2D,Encoder 4,"(None, 28, 28, 256)",589824,0,589824
+29,encoder4_bn2,BatchNormalization,Encoder 4,"(None, 28, 28, 256)",512,512,1024
+30,encoder4_relu2,Activation,Encoder 4,"(None, 28, 28, 256)",0,0,0
+31,encoder4_pool,MaxPooling2D,Encoder 4,"(None, 14, 14, 256)",0,0,0
+32,encoder4_dropout,Dropout,Encoder 4,"(None, 14, 14, 256)",0,0,0
+33,bottleneck_conv1,Conv2D,Bottleneck,"(None, 14, 14, 512)",1179648,0,1179648
+34,bottleneck_bn1,BatchNormalization,Bottleneck,"(None, 14, 14, 512)",1024,1024,2048
+35,bottleneck_relu1,Activation,Bottleneck,"(None, 14, 14, 512)",0,0,0
+36,bottleneck_conv2,Conv2D,Bottleneck,"(None, 14, 14, 512)",2359296,0,2359296
+37,bottleneck_bn2,BatchNormalization,Bottleneck,"(None, 14, 14, 512)",1024,1024,2048
+38,bottleneck_relu2,Activation,Bottleneck,"(None, 14, 14, 512)",0,0,0
+39,bottleneck_dropout,Dropout,Bottleneck,"(None, 14, 14, 512)",0,0,0
+40,decoder4_upsample,Conv2DTranspose,Decoder 4,"(None, 28, 28, 256)",524544,0,524544
+41,decoder4_skip,Concatenate,Decoder 4,"(None, 28, 28, 512)",0,0,0
+42,decoder4_dropout,Dropout,Decoder 4,"(None, 28, 28, 512)",0,0,0
+43,decoder4_conv1,Conv2D,Decoder 4,"(None, 28, 28, 256)",1179648,0,1179648
+44,decoder4_bn1,BatchNormalization,Decoder 4,"(None, 28, 28, 256)",512,512,1024
+45,decoder4_relu1,Activation,Decoder 4,"(None, 28, 28, 256)",0,0,0
+46,decoder4_conv2,Conv2D,Decoder 4,"(None, 28, 28, 256)",589824,0,589824
+47,decoder4_bn2,BatchNormalization,Decoder 4,"(None, 28, 28, 256)",512,512,1024
+48,decoder4_relu2,Activation,Decoder 4,"(None, 28, 28, 256)",0,0,0
+49,decoder3_upsample,Conv2DTranspose,Decoder 3,"(None, 56, 56, 128)",131200,0,131200
+50,decoder3_skip,Concatenate,Decoder 3,"(None, 56, 56, 256)",0,0,0
+51,decoder3_dropout,Dropout,Decoder 3,"(None, 56, 56, 256)",0,0,0
+52,decoder3_conv1,Conv2D,Decoder 3,"(None, 56, 56, 128)",294912,0,294912
+53,decoder3_bn1,BatchNormalization,Decoder 3,"(None, 56, 56, 128)",256,256,512
+54,decoder3_relu1,Activation,Decoder 3,"(None, 56, 56, 128)",0,0,0
+55,decoder3_conv2,Conv2D,Decoder 3,"(None, 56, 56, 128)",147456,0,147456
+56,decoder3_bn2,BatchNormalization,Decoder 3,"(None, 56, 56, 128)",256,256,512
+57,decoder3_relu2,Activation,Decoder 3,"(None, 56, 56, 128)",0,0,0
+58,decoder2_upsample,Conv2DTranspose,Decoder 2,"(None, 112, 112, 64)",32832,0,32832
+59,decoder2_skip,Concatenate,Decoder 2,"(None, 112, 112, 128)",0,0,0
+60,decoder2_dropout,Dropout,Decoder 2,"(None, 112, 112, 128)",0,0,0
+61,decoder2_conv1,Conv2D,Decoder 2,"(None, 112, 112, 64)",73728,0,73728
+62,decoder2_bn1,BatchNormalization,Decoder 2,"(None, 112, 112, 64)",128,128,256
+63,decoder2_relu1,Activation,Decoder 2,"(None, 112, 112, 64)",0,0,0
+64,decoder2_conv2,Conv2D,Decoder 2,"(None, 112, 112, 64)",36864,0,36864
+65,decoder2_bn2,BatchNormalization,Decoder 2,"(None, 112, 112, 64)",128,128,256
+66,decoder2_relu2,Activation,Decoder 2,"(None, 112, 112, 64)",0,0,0
+67,decoder1_upsample,Conv2DTranspose,Decoder 1,"(None, 224, 224, 32)",8224,0,8224
+68,decoder1_skip,Concatenate,Decoder 1,"(None, 224, 224, 64)",0,0,0
+69,decoder1_dropout,Dropout,Decoder 1,"(None, 224, 224, 64)",0,0,0
+70,decoder1_conv1,Conv2D,Decoder 1,"(None, 224, 224, 32)",18432,0,18432
+71,decoder1_bn1,BatchNormalization,Decoder 1,"(None, 224, 224, 32)",64,64,128
+72,decoder1_relu1,Activation,Decoder 1,"(None, 224, 224, 32)",0,0,0
+73,decoder1_conv2,Conv2D,Decoder 1,"(None, 224, 224, 32)",9216,0,9216
+74,decoder1_bn2,BatchNormalization,Decoder 1,"(None, 224, 224, 32)",64,64,128
+75,decoder1_relu2,Activation,Decoder 1,"(None, 224, 224, 32)",0,0,0
+76,segmentation_output,Conv2D,Output,"(None, 224, 224, 1)",33,0,33

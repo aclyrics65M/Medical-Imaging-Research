@@ -1,0 +1,51 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "architecture": "Model_6_UNet",
+    "optimizer": {
+        "name": "Adam",
+        "learning_rate": 9.999999747378752e-05,
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "epsilon": 1e-07,
+        "amsgrad": false
+    },
+    "loss_function": {
+        "name": "bce_dice_loss",
+        "bce_weight": 0.5,
+        "dice_weight": 0.5,
+        "smoothing_factor": 1e-06
+    },
+    "evaluation_metrics": [
+        "accuracy",
+        "balanced_accuracy",
+        "precision",
+        "sensitivity",
+        "specificity",
+        "f1_score",
+        "dice_coefficient",
+        "iou",
+        "npv",
+        "roc_auc",
+        "pr_auc",
+        "binary_cross_entropy",
+        "dice_loss"
+    ],
+    "segmentation_threshold": 0.5,
+    "batch_size": 16,
+    "maximum_epochs": 5,
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "output_shape": [
+        224,
+        224,
+        1
+    ],
+    "total_parameters": 7768353,
+    "random_seed": 42,
+    "run_eagerly": false,
+    "tensorflow_version": "2.13.1"
+}

@@ -1,0 +1,50 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "training_run_id": "20261212_232512_338601",
+    "monitor_metric": "val_dice_coefficient",
+    "monitor_mode": "max",
+    "random_seed": 42,
+    "callbacks": {
+        "ModelCheckpoint": {
+            "filepath": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_best_20261212_232512_338601.keras",
+            "monitor": "val_dice_coefficient",
+            "mode": "max",
+            "save_best_only": true,
+            "save_weights_only": false,
+            "save_freq": "epoch"
+        },
+        "ReduceLROnPlateau": {
+            "monitor": "val_dice_coefficient",
+            "mode": "max",
+            "factor": 0.5,
+            "patience": 3,
+            "min_delta": 0.0001,
+            "cooldown": 2,
+            "min_lr": 1e-07
+        },
+        "EarlyStopping": {
+            "monitor": "val_dice_coefficient",
+            "mode": "max",
+            "patience": 5,
+            "min_delta": 0.0001,
+            "restore_best_weights": true
+        },
+        "CSVLogger": {
+            "filename": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\logs\\unet_training_log_20261212_232512_338601.csv",
+            "separator": ",",
+            "append": false
+        },
+        "TensorBoard": {
+            "log_dir": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\logs\\tensorboard\\20261212_232512_338601",
+            "histogram_freq": 0,
+            "write_graph": true,
+            "write_images": false,
+            "update_freq": "epoch",
+            "profile_batch": 0
+        },
+        "TerminateOnNaN": {
+            "enabled": true
+        }
+    }
+}

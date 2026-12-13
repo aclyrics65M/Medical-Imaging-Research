@@ -1,0 +1,24 @@
+Layer Index,Layer Name,Layer Type,Architecture Stage,Output Shape,Trainable Parameters,Non-Trainable Parameters,Total Parameters
+1,encoder1_conv1,Conv2D,Encoder 1,"(None, 224, 224, 32)",288,0,288
+4,encoder1_conv2,Conv2D,Encoder 1,"(None, 224, 224, 32)",9216,0,9216
+9,encoder2_conv1,Conv2D,Encoder 2,"(None, 112, 112, 64)",18432,0,18432
+12,encoder2_conv2,Conv2D,Encoder 2,"(None, 112, 112, 64)",36864,0,36864
+17,encoder3_conv1,Conv2D,Encoder 3,"(None, 56, 56, 128)",73728,0,73728
+20,encoder3_conv2,Conv2D,Encoder 3,"(None, 56, 56, 128)",147456,0,147456
+25,encoder4_conv1,Conv2D,Encoder 4,"(None, 28, 28, 256)",294912,0,294912
+28,encoder4_conv2,Conv2D,Encoder 4,"(None, 28, 28, 256)",589824,0,589824
+33,bottleneck_conv1,Conv2D,Bottleneck,"(None, 14, 14, 512)",1179648,0,1179648
+36,bottleneck_conv2,Conv2D,Bottleneck,"(None, 14, 14, 512)",2359296,0,2359296
+40,decoder4_upsample,Conv2DTranspose,Decoder 4,"(None, 28, 28, 256)",524544,0,524544
+43,decoder4_conv1,Conv2D,Decoder 4,"(None, 28, 28, 256)",1179648,0,1179648
+46,decoder4_conv2,Conv2D,Decoder 4,"(None, 28, 28, 256)",589824,0,589824
+49,decoder3_upsample,Conv2DTranspose,Decoder 3,"(None, 56, 56, 128)",131200,0,131200
+52,decoder3_conv1,Conv2D,Decoder 3,"(None, 56, 56, 128)",294912,0,294912
+55,decoder3_conv2,Conv2D,Decoder 3,"(None, 56, 56, 128)",147456,0,147456
+58,decoder2_upsample,Conv2DTranspose,Decoder 2,"(None, 112, 112, 64)",32832,0,32832
+61,decoder2_conv1,Conv2D,Decoder 2,"(None, 112, 112, 64)",73728,0,73728
+64,decoder2_conv2,Conv2D,Decoder 2,"(None, 112, 112, 64)",36864,0,36864
+67,decoder1_upsample,Conv2DTranspose,Decoder 1,"(None, 224, 224, 32)",8224,0,8224
+70,decoder1_conv1,Conv2D,Decoder 1,"(None, 224, 224, 32)",18432,0,18432
+73,decoder1_conv2,Conv2D,Decoder 1,"(None, 224, 224, 32)",9216,0,9216
+76,segmentation_output,Conv2D,Output,"(None, 224, 224, 1)",33,0,33

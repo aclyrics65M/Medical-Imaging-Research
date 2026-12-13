@@ -1,0 +1,24 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "output_shape": [
+        224,
+        224,
+        1
+    ],
+    "total_layers": 77,
+    "total_parameters": 7768353,
+    "trainable_parameters": 7762465,
+    "non_trainable_parameters": 5888,
+    "base_filters": 32,
+    "maximum_filters": 512,
+    "encoder_depth": 4,
+    "decoder_depth": 4,
+    "dropout_rate": 0.2,
+    "random_seed": 42
+}

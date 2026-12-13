@@ -1,0 +1,17 @@
+{
+    "name": "Adam",
+    "weight_decay": null,
+    "clipnorm": null,
+    "global_clipnorm": null,
+    "clipvalue": null,
+    "use_ema": false,
+    "ema_momentum": 0.99,
+    "ema_overwrite_frequency": null,
+    "jit_compile": false,
+    "is_legacy_optimizer": false,
+    "learning_rate": 9.999999747378752e-05,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false
+}

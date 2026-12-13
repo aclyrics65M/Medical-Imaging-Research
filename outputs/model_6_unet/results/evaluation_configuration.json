@@ -1,0 +1,37 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "loss_function": "bce_dice_loss",
+    "bce_weight": 0.5,
+    "dice_weight": 0.5,
+    "smoothing_factor": 1e-06,
+    "segmentation_threshold": 0.5,
+    "primary_metrics": [
+        "dice_coefficient",
+        "iou"
+    ],
+    "evaluation_metrics": [
+        "accuracy",
+        "balanced_accuracy",
+        "precision",
+        "sensitivity",
+        "specificity",
+        "f1_score",
+        "dice_coefficient",
+        "iou",
+        "npv",
+        "roc_auc",
+        "pr_auc",
+        "binary_cross_entropy",
+        "dice_loss"
+    ],
+    "metric_aggregation": {
+        "threshold_metrics": "global_pixel_level",
+        "roc_auc": "global_pixel_level_approximation",
+        "pr_auc": "global_pixel_level_approximation",
+        "binary_cross_entropy": "mean_per_image",
+        "dice_loss": "mean_per_image"
+    },
+    "zero_denominator_policy": "return_zero",
+    "random_seed": 42
+}
