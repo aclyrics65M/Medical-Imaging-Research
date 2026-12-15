@@ -1,0 +1,23 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "completed_epochs": 2,
+    "remaining_epochs": 3,
+    "total_parameters": 7768353,
+    "original_optimizer_iterations": 912,
+    "recovered_optimizer_iterations": 912,
+    "original_learning_rate": 9.999999747378752e-05,
+    "recovered_learning_rate": 9.999999747378752e-05,
+    "prediction_max_difference": 0.0,
+    "architecture_verified": true,
+    "weights_verified": true,
+    "optimizer_state_verified": true,
+    "iterations_verified": true,
+    "learning_rate_verified": true,
+    "predictions_verified": true,
+    "metrics_verified": true,
+    "recovery_verified": true,
+    "checkpoint_path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_recovered_epoch2_20261214_160238.keras",
+    "checkpoint_sha256": "8c2f7399d94d00d0b4d531929c6838247722aec84c37d18f8be6de3d00ec1538",
+    "verification_duration_seconds": 5.427092600031756
+}

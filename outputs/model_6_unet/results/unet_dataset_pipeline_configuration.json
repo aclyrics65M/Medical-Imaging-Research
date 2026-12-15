@@ -1,0 +1,24 @@
+{
+    "cache_version": "v1",
+    "cache_directory": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\dataset_cache",
+    "cache_storage": "numpy_memmap",
+    "preprocessing_fingerprint": "a49a7cd199acb549eaf4d7ba31ef933849bea7176c907bdd0fac4cbfc861442e",
+    "parallel_workers": 4,
+    "prefetch_batches": 2,
+    "batch_size": 16,
+    "random_seed": 42,
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "output_shape": [
+        224,
+        224,
+        1
+    ],
+    "validated_pairs": 10625,
+    "estimated_cache_gib": 3.9720535278320312,
+    "index_based_shuffling": true,
+    "cache_equivalence_verified": true
+}

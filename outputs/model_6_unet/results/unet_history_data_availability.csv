@@ -1,0 +1,6 @@
+Epoch,Training Metrics Available,Validation Metrics Available,Training Metric Source,Validation Metric Source,Recorded Duration Available
+1,False,True,Unavailable,Recovered TensorBoard,False
+2,True,True,Rounded console output,Recovered TensorBoard,False
+3,True,True,Controlled batch training,Controlled batch validation,True
+4,True,True,Controlled batch training,Controlled batch validation,True
+5,True,True,Controlled batch training,Controlled batch validation,True

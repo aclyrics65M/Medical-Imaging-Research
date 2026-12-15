@@ -1,0 +1,31 @@
+{
+    "completed_epochs": 2,
+    "optimizer_iterations": 912,
+    "training_metrics_recovered": 14,
+    "training_metrics_precision": "rounded_console_values",
+    "validation_metrics_recovered": 14,
+    "validation_metrics_complete": true,
+    "validation_metric_sources": {
+        "iou": "TensorBoard",
+        "roc_auc": "TensorBoard",
+        "dice_coefficient": "TensorBoard",
+        "sensitivity": "TensorBoard",
+        "npv": "TensorBoard",
+        "balanced_accuracy": "TensorBoard",
+        "precision": "TensorBoard",
+        "pr_auc": "TensorBoard",
+        "accuracy": "TensorBoard",
+        "binary_cross_entropy": "TensorBoard",
+        "dice_loss": "TensorBoard",
+        "specificity": "TensorBoard",
+        "loss": "TensorBoard",
+        "f1_score": "TensorBoard"
+    },
+    "snapshot_matches_validation": true,
+    "epoch1_validation_dice": 0.1236371099948883,
+    "epoch2_validation_dice": 0.21376964449882507,
+    "epoch1_training_metrics_available": false,
+    "history_recovery_verified": true,
+    "history_path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\results\\unet_recovered_training_history.csv",
+    "checkpoint_path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_recovered_epoch2_20261214_160238.keras"
+}

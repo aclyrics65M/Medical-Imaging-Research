@@ -1,0 +1,61 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "intended_use": "Experimental medical image computing research",
+    "clinical_validation_completed": false,
+    "external_dataset_validation_completed": false,
+    "limitations": [
+        {
+            "category": "Training duration",
+            "description": "The model was trained for five epochs. Optimal convergence has not been established."
+        },
+        {
+            "category": "Training recovery",
+            "description": "Training was resumed from recovered checkpoints. Exact stochastic continuation and original callback state were not preserved."
+        },
+        {
+            "category": "Training history",
+            "description": "Epoch 1 training metrics are unavailable. Epoch 2 training metrics were recovered from rounded console values."
+        },
+        {
+            "category": "Patient independence",
+            "description": "Image-level and series-level partition separation were verified, but patient-level independence could not be established."
+        },
+        {
+            "category": "Dataset coverage",
+            "description": "Only MRI images with resolvable and validated segmentation masks were included."
+        },
+        {
+            "category": "Class imbalance",
+            "description": "Background pixels substantially outnumber tumor pixels. Pixel accuracy alone is insufficient to characterize performance."
+        },
+        {
+            "category": "Segmentation accuracy",
+            "description": "The observed Dice and IoU measurements indicate substantial remaining spatial segmentation errors."
+        },
+        {
+            "category": "Normal-image false positives",
+            "description": "False-positive foreground predictions occurred in a substantial proportion of normal testing images."
+        },
+        {
+            "category": "Boundary measurements",
+            "description": "HD95 and ASSD are measured in resized-image pixels rather than physical millimeters. Undefined distances are excluded from means."
+        },
+        {
+            "category": "Two-dimensional architecture",
+            "description": "The model processes individual MRI images without explicit volumetric or inter-slice spatial context."
+        },
+        {
+            "category": "Tumor representation",
+            "description": "Tumor categories have unequal sample sizes. Tumor-specific results are descriptive and may be unstable for small groups."
+        },
+        {
+            "category": "Probability calibration",
+            "description": "Sigmoid output scores have not been independently calibrated as clinical probabilities."
+        },
+        {
+            "category": "Clinical generalization",
+            "description": "External validation and prospective clinical evaluation have not been performed."
+        }
+    ]
+}

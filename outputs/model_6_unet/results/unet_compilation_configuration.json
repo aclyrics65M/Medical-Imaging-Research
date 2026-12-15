@@ -8,7 +8,9 @@
         "beta_1": 0.9,
         "beta_2": 0.999,
         "epsilon": 1e-07,
-        "amsgrad": false
+        "amsgrad": false,
+        "iterations": 456,
+        "state_restored": true
     },
     "loss_function": {
         "name": "bce_dice_loss",
@@ -31,6 +33,8 @@
         "binary_cross_entropy",
         "dice_loss"
     ],
+    "evaluation_metric_count": 13,
+    "keras_metric_object_count": 5,
     "segmentation_threshold": 0.5,
     "batch_size": 16,
     "maximum_epochs": 5,
@@ -47,5 +51,32 @@
     "total_parameters": 7768353,
     "random_seed": 42,
     "run_eagerly": false,
-    "tensorflow_version": "2.13.1"
+    "tensorflow_version": "2.13.1",
+    "cpu_configuration": {
+        "intra_op_threads": 14,
+        "inter_op_threads": 2,
+        "onednn_enabled": true,
+        "precision": "float32"
+    },
+    "recovery": {
+        "completed_epochs": 1,
+        "initial_epoch": 1,
+        "remaining_epochs": 4,
+        "original_checkpoint": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_recovered_epoch1_20261213_175803.keras",
+        "optimized_checkpoint": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_recovered_epoch1_optimized.keras",
+        "original_checkpoint_sha256": "418002b0e6cbde3aac23d27ef33946048361a67cc3b018b33fca864681e96434",
+        "epoch1_validation_dice": 0.1236371099948883,
+        "model_weights_preserved": true,
+        "optimizer_state_preserved": true,
+        "original_training_metrics_available": false,
+        "original_callback_state_available": false
+    },
+    "verification": {
+        "recovery_verified": true,
+        "epoch1_validation_verified": true,
+        "compiled_evaluation_verified": true,
+        "full_model_serialization_verified": true,
+        "original_checkpoint_preserved": true,
+        "model_compilation_verified": true
+    }
 }

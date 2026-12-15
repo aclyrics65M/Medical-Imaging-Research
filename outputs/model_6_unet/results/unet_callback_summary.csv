@@ -1,7 +1,8 @@
-Callback,Monitor,Mode,Configuration
-ModelCheckpoint,val_dice_coefficient,max,Save best complete model
-ReduceLROnPlateau,val_dice_coefficient,max,"Patience=3, Factor=0.5"
-EarlyStopping,val_dice_coefficient,max,"Patience=5, Restore best weights"
-CSVLogger,Training and validation metrics,Epoch,CSV logging enabled
-TensorBoard,Training and validation metrics,Epoch,Interactive monitoring enabled
-TerminateOnNaN,Training loss,Batch,Numerical instability protection
+Callback,Order
+TerminateOnNaN,1
+CompletedEpochGuard,2
+ReduceLROnPlateau,3
+EarlyStopping,4
+AtomicEpochCheckpoint,5
+CSVLogger,6
+TensorBoard,7

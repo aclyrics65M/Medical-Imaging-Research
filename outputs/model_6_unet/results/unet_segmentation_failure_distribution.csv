@@ -1,0 +1,6 @@
+failure_mode,image_count,percentage
+Empty prediction,89,5.661577608142494
+Disjoint prediction,264,16.793893129770993
+Low overlap,476,30.279898218829516
+Moderate overlap,269,17.111959287531807
+High overlap,474,30.15267175572519

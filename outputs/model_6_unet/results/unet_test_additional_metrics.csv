@@ -1,0 +1,9 @@
+Metric,Testing
+mcc,0.5052249964445696
+false_positive_rate,0.013411444371210978
+false_negative_rate,0.4630299111533447
+foreground_prevalence,0.024279945634312006
+predicted_foreground_fraction,0.026123419795448855
+normal_image_false_positive_rate,0.7241379310344828
+tumor_image_empty_prediction_rate,0.056615776081424936
+normal_mean_predicted_foreground_fraction,0.014505836008972553

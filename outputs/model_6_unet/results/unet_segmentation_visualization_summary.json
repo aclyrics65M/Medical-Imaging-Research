@@ -1,0 +1,47 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "testing_images": 1630,
+    "random_seed": 42,
+    "segmentation_threshold": 0.5,
+    "visualization_groups": 8,
+    "samples_per_standard_category": 6,
+    "selected_image_occurrences": 51,
+    "unique_selected_images": 51,
+    "represented_tumor_types": 9,
+    "panels_per_image": 7,
+    "panel_titles": [
+        "Preprocessed MRI",
+        "Ground Truth",
+        "Prediction",
+        "Probability Map",
+        "Ground-Truth Overlay",
+        "Prediction Overlay",
+        "Spatial Error Map"
+    ],
+    "overlay_alpha": 0.45,
+    "error_color_convention": {
+        "true_positive": "#22C55E",
+        "false_positive": "#EF4444",
+        "false_negative": "#3B82F6"
+    },
+    "boundary_distance_units": "resized_image_pixels",
+    "undefined_boundary_display": "N/A",
+    "tumor_type_selection_method": "nearest_to_within_type_median_dice",
+    "selection_overlap_allowed": true,
+    "spatial_error_map_verified": true,
+    "scientific_figures": 9,
+    "exported_figure_files": 18,
+    "figure_formats": [
+        "PNG",
+        "PDF"
+    ],
+    "raster_dpi": 300,
+    "figure_directory": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\figures\\segmentation_predictions",
+    "selection_manifest": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\results\\unet_visualization_selection_manifest.csv",
+    "additional_inference": false,
+    "additional_optimizer_updates": 0,
+    "optimizer_iterations": 2280,
+    "visualization_duration_seconds": 78.79527070000768,
+    "segmentation_visualization_completed": true
+}

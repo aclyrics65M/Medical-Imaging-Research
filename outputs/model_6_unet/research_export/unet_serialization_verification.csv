@@ -1,0 +1,14 @@
+Verification,Passed
+architecture_verified,True
+parameter_count_verified,True
+model_weights_verified,True
+optimizer_state_verified,True
+optimizer_iterations_verified,True
+learning_rate_verified,True
+prediction_equivalence_verified,True
+binary_prediction_equivalence_verified,True
+independent_weights_verified,True
+independent_predictions_verified,True
+original_model_state_verified,True
+original_optimizer_state_verified,True
+original_checkpoint_preserved,True

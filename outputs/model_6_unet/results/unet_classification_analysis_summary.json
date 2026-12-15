@@ -1,0 +1,56 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "testing_images": 1630,
+    "evaluated_pixels": 81786880,
+    "segmentation_threshold": 0.5,
+    "foreground_prevalence": 0.024279945634312006,
+    "histogram_bins": 4096,
+    "original_keras_auc_thresholds": 200,
+    "original_keras_roc_auc": 0.9365273714065552,
+    "original_keras_pr_auc": 0.48629042506217957,
+    "histogram_roc_auc": 0.9356668748753272,
+    "histogram_trapezoidal_pr_auc": 0.4947222312589366,
+    "histogram_average_precision": 0.4938907261960761,
+    "auc_method": "histogram_based_approximation",
+    "pr_auc_method": "trapezoidal_integration",
+    "average_precision_method": "recall_increment_weighted_precision",
+    "pixel_confusion_counts": {
+        "tp": 1066305,
+        "tn": 78730851,
+        "fp": 1070248,
+        "fn": 919476
+    },
+    "image_confusion_counts": {
+        "tp": 1483,
+        "tn": 16,
+        "fp": 42,
+        "fn": 89
+    },
+    "image_detection_definition": "at_least_one_predicted_foreground_pixel",
+    "image_detection_metrics": {
+        "accuracy": 0.9196319018404908,
+        "precision": 0.9724590163934427,
+        "sensitivity": 0.943384223918575,
+        "specificity": 0.27586206896551724,
+        "f1_score": 0.9577010009686794,
+        "false_positive_rate": 0.7241379310344828,
+        "false_negative_rate": 0.056615776081424936,
+        "mcc": 0.1654409270934854,
+        "balanced_accuracy": 0.6096231464420461
+    },
+    "threshold_analysis_descriptive_only": true,
+    "test_set_threshold_optimization": false,
+    "additional_inference": false,
+    "additional_optimizer_updates": 0,
+    "optimizer_iterations": 2280,
+    "scientific_figures": 9,
+    "exported_figure_files": 18,
+    "figure_formats": [
+        "PNG",
+        "PDF"
+    ],
+    "figure_directory": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\figures\\classification_analysis",
+    "analysis_duration_seconds": 12.414126000017859,
+    "classification_analysis_completed": true
+}

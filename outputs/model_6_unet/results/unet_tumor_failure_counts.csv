@@ -1,0 +1,10 @@
+tumor_type,Empty prediction,Disjoint prediction,Low overlap,Moderate overlap,High overlap
+Astrocytoma,4,51,115,89,148
+Schwannoma,0,54,30,24,77
+Medulloblastoma,0,11,61,28,39
+Germinoma,0,1,28,13,11
+Oligodendroglioma,3,19,72,31,36
+Glioblastoma,28,57,54,25,72
+Ependymoma - Subependymoma,4,15,46,24,19
+Meningioma,50,54,70,35,72
+Ganglioglioma,0,2,0,0,0

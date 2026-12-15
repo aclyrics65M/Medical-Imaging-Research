@@ -1,0 +1,9 @@
+Metric,Value
+Normal testing images,58.0
+Correct empty predictions,16.0
+False-positive images,42.0
+False-positive image rate,0.7241379310344828
+Mean false-positive pixels,727.8448275862069
+Median false-positive pixels,384.5
+Maximum false-positive pixels,3091.0
+Mean foreground fraction,0.01450583600897252

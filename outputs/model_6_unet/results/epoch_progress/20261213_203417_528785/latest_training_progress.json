@@ -1,0 +1,33 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "training_run_id": "20261213_203417_528785",
+    "completed_epoch": 1,
+    "maximum_epochs": 5,
+    "optimizer_iterations": 456,
+    "learning_rate": 9.999999747378752e-05,
+    "validation_dice": 0.1236371099948883,
+    "best_validation_dice": 0.1236371099948883,
+    "best_epoch": 1,
+    "epoch_checkpoint": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_recovered_epoch1_optimized.keras",
+    "best_checkpoint": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_best_20261213_203417_528785.keras",
+    "validation_metrics": {
+        "loss": 0.5978513956069946,
+        "accuracy": 0.979533076286316,
+        "balanced_accuracy": 0.5362138152122498,
+        "precision": 0.3476130664348602,
+        "sensitivity": 0.0751901715993881,
+        "specificity": 0.9972373843193054,
+        "f1_score": 0.1236371099948883,
+        "dice_coefficient": 0.1236371099948883,
+        "iou": 0.0658918991684913,
+        "npv": 0.9821685552597046,
+        "roc_auc": 0.8567911386489868,
+        "pr_auc": 0.1319383978843689,
+        "binary_cross_entropy": 0.250083863735199,
+        "dice_loss": 0.9456194043159484
+    },
+    "original_training_metrics_available": false,
+    "original_callback_state_available": false,
+    "timestamp": "2026-12-13T20:34:17.771172"
+}

@@ -1,0 +1,8 @@
+Metric,Value
+Original Batch Duration (seconds),15.2905
+Metric-Free Batch Duration (seconds),3.8728
+Optimized Batch Duration (seconds),2.2815026999887777
+Batch Time Reduction (%),85.07895294471221
+Speedup Factor,6.7019425399212595
+Estimated Epoch Duration (hours),0.28899034199857854
+Estimated Remaining Training (hours),1.1559613679943141

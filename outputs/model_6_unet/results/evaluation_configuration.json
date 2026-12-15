@@ -25,12 +25,31 @@
         "binary_cross_entropy",
         "dice_loss"
     ],
+    "evaluation_metric_count": 13,
+    "keras_metric_object_count": 5,
     "metric_aggregation": {
         "threshold_metrics": "global_pixel_level",
         "roc_auc": "global_pixel_level_approximation",
         "pr_auc": "global_pixel_level_approximation",
         "binary_cross_entropy": "mean_per_image",
         "dice_loss": "mean_per_image"
+    },
+    "optimization": {
+        "shared_confusion_matrix": true,
+        "confusion_metric_count": 9,
+        "confusion_count_reductions_before": 36,
+        "confusion_count_reductions_after": 4,
+        "confusion_accumulator_dtype": "float64",
+        "unweighted_batch_count_dtype": "int64",
+        "auc_thresholds": 200,
+        "explicit_metric_serialization": true,
+        "legacy_metric_compatibility": true
+    },
+    "verification": {
+        "global_aggregation": true,
+        "edge_cases": true,
+        "metric_serialization": true,
+        "loss_functions": true
     },
     "zero_denominator_policy": "return_zero",
     "random_seed": 42

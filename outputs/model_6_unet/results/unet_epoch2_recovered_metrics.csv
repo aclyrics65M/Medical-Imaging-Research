@@ -1,0 +1,15 @@
+Metric,Training,Training Source,Validation,Validation Source
+loss,0.5549,Console output (rounded),0.5569379925727844,TensorBoard
+accuracy,0.9739,Console output (rounded),0.9549015164375305,TensorBoard
+balanced_accuracy,0.6834,Console output (rounded),0.6433232426643372,TensorBoard
+precision,0.3845,Console output (rounded),0.1606675684452057,TensorBoard
+sensitivity,0.3801,Console output (rounded),0.3193017542362213,TensorBoard
+specificity,0.9868,Console output (rounded),0.9673446416854858,TensorBoard
+f1_score,0.3815,Console output (rounded),0.21376964449882507,TensorBoard
+dice_coefficient,0.3815,Console output (rounded),0.21376964449882507,TensorBoard
+iou,0.2358,Console output (rounded),0.11967641860246658,TensorBoard
+npv,0.9866,Console output (rounded),0.9864112734794617,TensorBoard
+roc_auc,0.9155,Console output (rounded),0.9010074138641357,TensorBoard
+pr_auc,0.3499,Console output (rounded),0.18092948198318481,TensorBoard
+binary_cross_entropy,0.2118,Console output (rounded),0.19953063130378723,TensorBoard
+dice_loss,0.8979,Console output (rounded),0.9143453240394592,TensorBoard

@@ -1,0 +1,7 @@
+segmentation_quality,image_count,percentage
+Zero overlap,353,22.455470737913487
+Very low overlap,273,17.36641221374046
+Low overlap,203,12.913486005089059
+Moderate overlap,269,17.111959287531807
+High overlap,286,18.193384223918574
+Very high overlap,188,11.959287531806616

@@ -1,0 +1,15 @@
+Epoch,Partition,Metric,Optimizer Iterations,Validation Value
+1,validation,loss,456,0.5978513956069946
+1,validation,accuracy,456,0.9795330762863159
+1,validation,balanced_accuracy,456,0.5362138152122498
+1,validation,precision,456,0.34761306643486023
+1,validation,sensitivity,456,0.07519017159938812
+1,validation,specificity,456,0.9972373843193054
+1,validation,f1_score,456,0.1236371099948883
+1,validation,dice_coefficient,456,0.1236371099948883
+1,validation,iou,456,0.06589189916849136
+1,validation,npv,456,0.9821685552597046
+1,validation,roc_auc,456,0.8567911386489868
+1,validation,pr_auc,456,0.1319383978843689
+1,validation,binary_cross_entropy,456,0.250083863735199
+1,validation,dice_loss,456,0.9456194043159485

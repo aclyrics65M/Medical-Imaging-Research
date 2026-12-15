@@ -1,0 +1,27 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "completed_epochs": 5,
+    "best_epoch": 5,
+    "best_validation_dice": 0.4910114407539367,
+    "initial_validation_dice": 0.1236371099948883,
+    "best_validation_iou": 0.3253910839557647,
+    "best_validation_roc_auc": 0.9386758804321288,
+    "best_validation_pr_auc": 0.4761122167110443,
+    "recorded_training_hours": 17.74610451274999,
+    "recorded_duration_scope": "epochs_3_to_5",
+    "epoch1_training_metrics_available": false,
+    "epoch2_training_metrics_rounded": true,
+    "validation_history_complete": true,
+    "missing_values_imputed": false,
+    "figure_count": 10,
+    "exported_figure_files": 20,
+    "figure_formats": [
+        "PNG",
+        "PDF"
+    ],
+    "figure_resolution_dpi": 300,
+    "figure_directory": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\figures\\learning_curves",
+    "additional_optimizer_updates": 0,
+    "learning_curves_completed": true
+}

@@ -1,0 +1,8 @@
+Metric,Value
+Baseline Batch Duration (seconds),15.290531250007916
+Metric-Free Batch Duration (seconds),3.8728187500091735
+Estimated Metric Overhead (seconds),11.417712499998743
+Estimated Metric Overhead (%),74.6717842128136
+Speedup Factor,3.948165983748064
+Metric-Free Epoch Estimate (hours),0.49055704166782865
+Metric-Free Remaining Training (hours),1.9622281666713146

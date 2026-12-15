@@ -1,14 +1,14 @@
-Metric,Test Value
-accuracy,0.5
-balanced_accuracy,0.5
-precision,0.5
-sensitivity,0.5
-specificity,0.5
-f1_score,0.5
-dice_coefficient,0.5
-iou,0.3333333432674408
-npv,0.5
-roc_auc,0.75
-pr_auc,0.7972674369812012
-binary_cross_entropy,0.5827459096908569
-dice_loss,0.36585360765457153
+Metric,Expected Value,Test Value,Verified
+accuracy,0.5,0.5,True
+balanced_accuracy,0.5,0.5,True
+precision,0.5,0.5,True
+sensitivity,0.5,0.5,True
+specificity,0.5,0.5,True
+f1_score,0.5,0.5,True
+dice_coefficient,0.5,0.5,True
+iou,0.3333333333333333,0.3333333432674408,True
+npv,0.5,0.5,True
+roc_auc,0.75,0.75,True
+pr_auc,0.797267,0.7972674369812012,True
+binary_cross_entropy,0.582746,0.5827459096908569,True
+dice_loss,0.365854,0.36585360765457153,True

@@ -1,0 +1,82 @@
+{
+    "model_id": 6,
+    "model_name": "U-Net",
+    "random_seed": 42,
+    "python_version": "3.11.7",
+    "tensorflow_version": "2.13.1",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "physical_cpu_cores": 14,
+    "logical_cpu_cores": 20,
+    "system_memory_gib": 31.692092895507812,
+    "visible_gpu_devices": [],
+    "cpu_intra_op_threads": 14,
+    "cpu_inter_op_threads": 2,
+    "software_versions": {
+        "tensorflow": "2.13.1",
+        "keras": "2.13.1",
+        "numpy": "1.24.3",
+        "pandas": "2.1.4",
+        "scipy": "1.11.4",
+        "scikit-learn": "1.2.2",
+        "scikit-image": "0.22.0",
+        "matplotlib": "3.8.0",
+        "seaborn": "0.12.2",
+        "Pillow": "10.2.0",
+        "psutil": "5.9.0",
+        "h5py": "3.9.0",
+        "tensorboard": "2.13.0",
+        "tqdm": "4.65.0"
+    },
+    "reproducibility_inputs": {
+        "master_manifest": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\preprocessing\\manifests\\brain_mri_master_manifest.csv",
+            "size_bytes": 5360392,
+            "sha256": "c745b0c2f0208401588a0e993c066a6aa0477a721c8544048557e97e0aed87ea"
+        },
+        "original_split_manifest": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\Code\\preprocessing\\manifests\\brain_mri_split_manifest.csv",
+            "size_bytes": 3610339,
+            "sha256": "f895f2ff3826962ef1c99ab213e683c2441c2c4a227e11469a03d9e588a1c362"
+        },
+        "segmentation_split_manifest": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\results\\unet_segmentation_split_manifest.csv",
+            "size_bytes": 13389641,
+            "sha256": "9ae0978e6d51106346a361cdf60618e070e5716b738a9a0ecf11537f368644eb"
+        },
+        "validated_segmentation_manifest": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\results\\validated_segmentation_manifest.csv",
+            "size_bytes": 13389641,
+            "sha256": "9ae0978e6d51106346a361cdf60618e070e5716b738a9a0ecf11537f368644eb"
+        },
+        "training_history": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\results\\training_history.csv",
+            "size_bytes": 2943,
+            "sha256": "d548aa8a26e3b331528a624c8f4fc57cd89ab194bfdcca5dc7b3571d71ba7885"
+        },
+        "selected_training_checkpoint": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet_best_20261214_220807_473059.keras",
+            "size_bytes": 93481859,
+            "sha256": "bd0770f3fedbf32a8e1d3a19267adfe1021e7b13a018a6ff50a81a818e0b366a"
+        },
+        "final_serialized_model": {
+            "path": "c:\\Users\\fgmam\\Documents\\GitHub\\Medical-Imaging-Research\\outputs\\model_6_unet\\models\\unet.keras",
+            "size_bytes": 93458611,
+            "sha256": "d63051991a111bce3dfeebf6cc33c605babc46bb36ec613042ed796e22fdd7da"
+        }
+    },
+    "preprocessing_fingerprint": "a49a7cd199acb549eaf4d7ba31ef933849bea7176c907bdd0fac4cbfc861442e",
+    "original_partition_assignments_preserved": true,
+    "image_level_separation_verified": true,
+    "series_level_separation_verified": true,
+    "patient_level_separation_verified": false,
+    "persistent_dataset_cache_verified": true,
+    "epoch1_training_metrics_available": false,
+    "epoch1_validation_metrics_recovered": true,
+    "epoch2_training_metrics_precision": "rounded_console_values",
+    "epoch2_validation_metrics_recovered": true,
+    "original_callback_state_available": false,
+    "exact_stochastic_continuation_guaranteed": false,
+    "model_serialization_verified": true,
+    "notebook_cleanup_pending": true
+}

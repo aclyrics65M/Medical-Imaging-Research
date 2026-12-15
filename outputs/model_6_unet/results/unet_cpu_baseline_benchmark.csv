@@ -1,0 +1,11 @@
+Metric,Value
+Dataset Loading (seconds),0.10806420000153594
+Forward Propagation (seconds),0.9847123000072315
+First Training Batch (seconds),12.893743500026176
+Second Training Batch (seconds),15.320548799994867
+Third Training Batch (seconds),15.260513700020965
+Average Subsequent Batch (seconds),15.290531250007916
+Estimated Training Time per Epoch (hours),1.9368006250010028
+Estimated Remaining Training Time (hours),7.747202500004011
+Average CPU Utilization (%),43.6
+Available RAM After Benchmark (GiB),9.247631072998047

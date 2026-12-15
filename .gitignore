@@ -1,0 +1,23 @@
+# Model 6 - U-Net generated dataset caches
+outputs/model_6_unet/dataset_cache/
+
+# Model 6 - U-Net generated prediction arrays
+outputs/model_6_unet/predictions/
+
+# Model 6 - U-Net training logs
+outputs/model_6_unet/logs/
+
+# Model 6 - U-Net historical checkpoints
+outputs/model_6_unet/models/epoch_checkpoints/
+outputs/model_6_unet/models/unet_recovered_*.keras
+outputs/model_6_unet/models/unet_best_*.keras
+
+# Temporary notebook backup
+Code/models/Model_6_U-Net/Model_6_U_Net_Cell15_Temporary.ipynb
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python generated files
+__pycache__/
+*.pyc

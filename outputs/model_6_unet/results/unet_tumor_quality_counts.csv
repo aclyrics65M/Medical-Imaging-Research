@@ -1,0 +1,10 @@
+tumor_type,Zero overlap,Very low overlap,Low overlap,Moderate overlap,High overlap,Very high overlap
+Astrocytoma,55,57,58,89,97,51
+Schwannoma,54,15,15,24,34,43
+Medulloblastoma,11,30,31,28,24,15
+Germinoma,1,16,12,13,11,0
+Oligodendroglioma,22,44,28,31,32,4
+Glioblastoma,85,28,26,25,41,31
+Ependymoma - Subependymoma,19,32,14,24,9,10
+Meningioma,104,51,19,35,38,34
+Ganglioglioma,2,0,0,0,0,0
