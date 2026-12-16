@@ -13,7 +13,7 @@ outputs/model_6_unet/models/unet_recovered_*.keras
 outputs/model_6_unet/models/unet_best_*.keras
 
 # Temporary notebook backup
-Code/models/Model_6_U-Net/Model_6_U_Net_Cell15_Temporary.ipynb
+# Code/models/Model_6_U-Net/Model_6_U_Net_Cell15_Temporary.ipynb
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
